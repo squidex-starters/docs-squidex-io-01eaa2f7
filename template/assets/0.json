@@ -1,0 +1,239 @@
+{
+  "$schema": "./../__json/assets.json",
+  "assets": [
+    {
+      "id": "f1b8c2ab-b731-a1cb-67cc-62bbade51cd1",
+      "mimeType": "image/webp",
+      "fileName": "01-logo.webp",
+      "fileHash": "K2S5ra6z8PEaxHXcb2MhTO14h/K/zEquCgXuTS6zn/0=",
+      "folderPath": "",
+      "slug": "01-logo.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "b0fb4da8-cec6-6503-6ff9-67394a7ba4e4",
+      "mimeType": "image/webp",
+      "fileName": "02-signup-to-squidex-6b3931e45646a9aeef1a10.webp",
+      "fileHash": "Zpdpd0KarTIWj/Uz3NEPspbmRwpOP7MrTu6XGW3l17U=",
+      "folderPath": "",
+      "slug": "02-signup-to-squidex-6b3931e45646a9aeef1a10.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "f1069763-b35f-355a-7aae-b129eef0ea66",
+      "mimeType": "image/webp",
+      "fileName": "08-create-app-4a10bd6c1620d2e9a488a91a66854.webp",
+      "fileHash": "Ms1GTjYZ06KRZimiokqdk/7F8nMVP6gjaxvVNqmVQsA=",
+      "folderPath": "",
+      "slug": "08-create-app-4a10bd6c1620d2e9a488a91a66854.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "a312e7b8-2bce-e23a-bd41-acd34f31d18d",
+      "mimeType": "image/webp",
+      "fileName": "03-screenshot.webp",
+      "fileHash": "VE8+FSAyfa/B7/Rty1kXK5FKe38zI76xt+HX0cOciIU=",
+      "folderPath": "",
+      "slug": "03-screenshot.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "5b265d9b-6256-7d7f-bf13-e367b42499c4",
+      "mimeType": "image/webp",
+      "fileName": "04-content-api-6fee3aa0c0a1960c8e0b92676f3f.webp",
+      "fileHash": "BFBSNqTm0YrQWsmF4jkEPbmVfPDsPQtyCo/cu40ej9U=",
+      "folderPath": "",
+      "slug": "04-content-api-6fee3aa0c0a1960c8e0b92676f3f.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "57c48a20-0f9c-a5ff-417d-0dfb20f23e8a",
+      "mimeType": "image/webp",
+      "fileName": "09-graphql-ccb91e0e43480409548ebef854d57b3c.webp",
+      "fileHash": "MuONlrZQi0hBUSDqraBapw6OSsych7qZqj0SIgb2UCo=",
+      "folderPath": "",
+      "slug": "09-graphql-ccb91e0e43480409548ebef854d57b3c.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "cb4d8ae8-2e9f-a012-63b8-ea2e92bff3b6",
+      "mimeType": "image/webp",
+      "fileName": "13-general-api-8891e101a60fd45e3ea4e1a398e1.webp",
+      "fileHash": "M5nDhn9labCtdmoDlnIQER7hLjF2NezMRj6Cj8ShgUM=",
+      "folderPath": "",
+      "slug": "13-general-api-8891e101a60fd45e3ea4e1a398e1.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "4345c128-8174-9ae3-0238-276fb26bb58e",
+      "mimeType": "image/webp",
+      "fileName": "05-creating-a-schema-937dce80ffd9e33b3f7b37.webp",
+      "fileHash": "oWlXagVjGKHXW4RUTQKGZR0zpn8bspvSxrK+dZnyTM8=",
+      "folderPath": "",
+      "slug": "05-creating-a-schema-937dce80ffd9e33b3f7b37.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "f3e0c40b-3c6f-46ad-03ee-709645a22a24",
+      "mimeType": "image/webp",
+      "fileName": "10-creating-a-field-7d9d0b30936c06e2d978765.webp",
+      "fileHash": "fUtTpH9rnYRMXaKRO1dCvbe8sOLF0rRfIrXRC7jh+sA=",
+      "folderPath": "",
+      "slug": "10-creating-a-field-7d9d0b30936c06e2d978765.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "36eea6dd-db8d-e3cb-168c-4547d1bb8870",
+      "mimeType": "image/webp",
+      "fileName": "14-an-example-of-a-schema-with-fields-of-di.webp",
+      "fileHash": "gbNrMVpkDt6QhgjLa2j+hiBshw81SDa72HMvndKUzb4=",
+      "folderPath": "",
+      "slug": "14-an-example-of-a-schema-with-fields-of-di.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "353b8185-c37a-ad58-8e12-760127caea8c",
+      "mimeType": "image/webp",
+      "fileName": "16-changing-the-state-of-a-field-589bfb3f15.webp",
+      "fileHash": "j+pU4kegWc/3yNmkV6E0a5KGXOl8jwwKmrMDZUXEHxk=",
+      "folderPath": "",
+      "slug": "16-changing-the-state-of-a-field-589bfb3f15.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "01ba4ade-d6f9-0c2f-8636-6ac845331af6",
+      "mimeType": "image/webp",
+      "fileName": "18-rich-text-editor-9fc4e176189426bdcf3a6be.webp",
+      "fileHash": "G+reytalmRJAfI6gAEIqWM0O5L3/E0Qe3lIZt1YP3lQ=",
+      "folderPath": "",
+      "slug": "18-rich-text-editor-9fc4e176189426bdcf3a6be.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "6bec988c-7823-ae57-7082-72334fd183ee",
+      "mimeType": "image/webp",
+      "fileName": "06-triggers-in-rules-aec93c63ac643fac9c5e36.webp",
+      "fileHash": "X81A2ivVQJd3XHNW0s52Tjqt6euZtmirsMMDvUi9NdI=",
+      "folderPath": "",
+      "slug": "06-triggers-in-rules-aec93c63ac643fac9c5e36.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "091b9644-a4da-b0c2-cad7-3e015a8c2da8",
+      "mimeType": "image/webp",
+      "fileName": "11-steps-in-a-flow-3799a69a33b766a0d1a46ccf.webp",
+      "fileHash": "f3OM3tOSL6caD7g7dAH7uuyGXOR1skQlSLmu+DcDLyg=",
+      "folderPath": "",
+      "slug": "11-steps-in-a-flow-3799a69a33b766a0d1a46ccf.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "303f037c-9de5-ef84-b039-eed931362734",
+      "mimeType": "image/webp",
+      "fileName": "15-creating-a-rule-f0ca3e153fa63aaa6c56b5d1.webp",
+      "fileHash": "FPcunJddcCZln9ambOuW34bKKSk0bWIIgW1Y1oFKHrM=",
+      "folderPath": "",
+      "slug": "15-creating-a-rule-f0ca3e153fa63aaa6c56b5d1.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "0ee66951-947f-ee1d-bc51-caa47711746f",
+      "mimeType": "image/webp",
+      "fileName": "17-triggers-when-a-blog-post-is-published-o.webp",
+      "fileHash": "8eOUIrx34q6LO2kt1DGM3r+alqUBb5zubBImnwgQd6Y=",
+      "folderPath": "",
+      "slug": "17-triggers-when-a-blog-post-is-published-o.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "127443e3-2e43-1a86-68fc-c242a7130f33",
+      "mimeType": "image/webp",
+      "fileName": "07-creating-a-script-50944959879637ef40c1a1.webp",
+      "fileHash": "J2X7P+5hr5iI/AmeQANL+XWi+unBULjIjoG9TZYDZgE=",
+      "folderPath": "",
+      "slug": "07-creating-a-script-50944959879637ef40c1a1.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    },
+    {
+      "id": "0ab07de9-aa09-e7b4-6cf8-eeea8a376585",
+      "mimeType": "image/webp",
+      "fileName": "12-scripting-for-assets-388e9804394675ece02.webp",
+      "fileHash": "jZwSdn+iLimzqUuYTXIWvWYU7fpve2GayaMZq2Wz4Ig=",
+      "folderPath": "",
+      "slug": "12-scripting-for-assets-388e9804394675ece02.webp",
+      "tags": [
+        "image"
+      ],
+      "metadata": {},
+      "isProtected": false
+    }
+  ]
+}

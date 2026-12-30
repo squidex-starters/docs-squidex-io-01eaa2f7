@@ -1,0 +1,141 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "pages",
+  "isSingleton": false,
+  "schemaType": "Default",
+  "schema": {
+    "properties": {
+      "label": "Pages"
+    },
+    "isPublished": true,
+    "fieldsInLists": [
+      "data.title",
+      "data.slug",
+      "status"
+    ],
+    "fieldsInReferences": [
+      "data.title"
+    ],
+    "fields": [
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "slug",
+        "properties": {
+          "label": "Slug",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Slug",
+          "isUnique": true,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "patternMessage": "Use lowercase letters, numbers and dashes only."
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "description",
+        "properties": {
+          "label": "Description",
+          "hints": "For search engines.",
+          "fieldType": "String",
+          "editor": "TextArea"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "breadcrumbs",
+        "properties": {
+          "label": "Breadcrumbs",
+          "fieldType": "Tags",
+          "editor": "Tags"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "sections",
+        "properties": {
+          "label": "Sections",
+          "fieldType": "Components",
+          "calculatedDefaultValue": "EmptyArray",
+          "schemaIds": [
+            "rich-text",
+            "figure",
+            "callout"
+          ]
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "updated",
+        "properties": {
+          "label": "Last update",
+          "fieldType": "DateTime",
+          "editor": "Date"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "updatedBy",
+        "properties": {
+          "label": "Updated by",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "editUrl",
+        "properties": {
+          "label": "Address to edit the page",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "previousTitle",
+        "properties": {
+          "label": "Title of the previous page",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "previousUrl",
+        "properties": {
+          "label": "Address of the previous page",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "nextTitle",
+        "properties": {
+          "label": "Title of the next page",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "nextUrl",
+        "properties": {
+          "label": "Address of the next page",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

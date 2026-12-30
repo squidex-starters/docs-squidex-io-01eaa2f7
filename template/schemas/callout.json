@@ -1,0 +1,49 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "callout",
+  "isSingleton": false,
+  "schemaType": "Component",
+  "schema": {
+    "properties": {
+      "label": "Note"
+    },
+    "isPublished": true,
+    "category": "Sections",
+    "fields": [
+      {
+        "name": "kind",
+        "properties": {
+          "label": "Kind",
+          "fieldType": "String",
+          "editor": "Dropdown",
+          "allowedValues": [
+            "tip",
+            "info",
+            "warning"
+          ]
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "title",
+        "properties": {
+          "label": "Title",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "text",
+        "properties": {
+          "label": "Text",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "RichText"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

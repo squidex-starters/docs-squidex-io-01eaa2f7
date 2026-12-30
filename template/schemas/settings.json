@@ -1,0 +1,218 @@
+{
+  "$schema": "./../__json/schema.json",
+  "name": "settings",
+  "isSingleton": false,
+  "schemaType": "Singleton",
+  "schema": {
+    "properties": {
+      "label": "Settings"
+    },
+    "isPublished": true,
+    "fields": [
+      {
+        "name": "name",
+        "properties": {
+          "label": "Name of the website",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "logo",
+        "properties": {
+          "label": "Logo",
+          "fieldType": "Assets",
+          "expectedType": "Image",
+          "mustBeImage": true,
+          "maxItems": 1,
+          "resolveFirst": true,
+          "resolveImage": true,
+          "previewMode": "ImageAndFileName"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "menu",
+        "properties": {
+          "label": "Menu",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "label",
+            "properties": {
+              "label": "Label",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "url",
+            "properties": {
+              "label": "Address",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "sidebar",
+        "properties": {
+          "label": "Sidebar",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "group",
+            "properties": {
+              "label": "Group",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "label",
+            "properties": {
+              "label": "Label",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "url",
+            "properties": {
+              "label": "Address",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "sub",
+            "properties": {
+              "label": "Sub page",
+              "fieldType": "Boolean",
+              "editor": "Toggle"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "footer",
+        "properties": {
+          "label": "Footer",
+          "fieldType": "Array",
+          "calculatedDefaultValue": "EmptyArray"
+        },
+        "nested": [
+          {
+            "name": "group",
+            "properties": {
+              "label": "Group",
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "label",
+            "properties": {
+              "label": "Label",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          },
+          {
+            "name": "url",
+            "properties": {
+              "label": "Address",
+              "isRequired": true,
+              "fieldType": "String",
+              "editor": "Input"
+            }
+          }
+        ],
+        "partitioning": "invariant"
+      },
+      {
+        "name": "copyright",
+        "properties": {
+          "label": "Copyright",
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "tocTitle",
+        "properties": {
+          "label": "Title of the table of contents",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "editLabel",
+        "properties": {
+          "label": "Label of the edit link",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "updatedLabel",
+        "properties": {
+          "label": "Label before the date",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "byLabel",
+        "properties": {
+          "label": "Label before the author",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "previousLabel",
+        "properties": {
+          "label": "Label of the previous page",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      },
+      {
+        "name": "nextLabel",
+        "properties": {
+          "label": "Label of the next page",
+          "isRequired": true,
+          "fieldType": "String",
+          "editor": "Input"
+        },
+        "partitioning": "invariant"
+      }
+    ]
+  }
+}

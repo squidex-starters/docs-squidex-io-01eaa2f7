@@ -1,0 +1,202 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "0d472e25-9232-6e83-5390-848d17afed74",
+      "schema": "settings",
+      "status": "Published",
+      "data": {
+        "name": {
+          "iv": "Squidex"
+        },
+        "logo": {
+          "iv": [
+            "f1b8c2ab-b731-a1cb-67cc-62bbade51cd1"
+          ]
+        },
+        "menu": {
+          "iv": [
+            {
+              "label": "Documentation",
+              "url": "/"
+            },
+            {
+              "label": "Community",
+              "url": "https://support.squidex.io"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/squidex/squidex"
+            },
+            {
+              "label": "Squidex Cloud",
+              "url": "https://cloud.squidex.io"
+            }
+          ]
+        },
+        "sidebar": {
+          "iv": [
+            {
+              "label": "Welcome to Squidex",
+              "url": "/"
+            },
+            {
+              "group": "Getting Started",
+              "label": "Squidex Cloud",
+              "url": "/squidex-cloud"
+            },
+            {
+              "group": "Getting Started",
+              "label": "Quick Start Guides",
+              "url": "/quick-start-guides"
+            },
+            {
+              "group": "Getting Started",
+              "label": "Installation Instructions",
+              "url": "/installation"
+            },
+            {
+              "group": "Getting Started",
+              "label": "Contributing and Developing",
+              "url": "https://docs.squidex.io/01-getting-started/contributing-and-developing"
+            },
+            {
+              "group": "Getting Started",
+              "label": "Roadmap",
+              "url": "https://docs.squidex.io/01-getting-started/roadmap"
+            },
+            {
+              "group": "Documentation",
+              "label": "Introduction and Use Case",
+              "url": "/introduction-and-use-case"
+            },
+            {
+              "group": "Documentation",
+              "label": "Glossary",
+              "url": "/glossary"
+            },
+            {
+              "group": "Documentation",
+              "label": "Concepts",
+              "url": "https://docs.squidex.io/02-documentation/concepts"
+            },
+            {
+              "group": "Documentation",
+              "label": "Schemas",
+              "url": "/schemas",
+              "sub": true
+            },
+            {
+              "group": "Documentation",
+              "label": "Rules",
+              "url": "/rules",
+              "sub": true
+            },
+            {
+              "group": "Documentation",
+              "label": "Software Development Kits",
+              "url": "https://docs.squidex.io/02-documentation/software-development-kits"
+            },
+            {
+              "group": "Documentation",
+              "label": "Developer Guides",
+              "url": "https://docs.squidex.io/02-documentation/developer-guides"
+            },
+            {
+              "group": "Documentation",
+              "label": "API",
+              "url": "/api-overview",
+              "sub": true
+            },
+            {
+              "group": "Documentation",
+              "label": "Scripting",
+              "url": "/scripting",
+              "sub": true
+            }
+          ]
+        },
+        "footer": {
+          "iv": [
+            {
+              "group": "Docs",
+              "label": "Getting Started",
+              "url": "/squidex-cloud"
+            },
+            {
+              "group": "Docs",
+              "label": "Introduction",
+              "url": "/introduction-and-use-case"
+            },
+            {
+              "group": "Docs",
+              "label": "Developer Guides",
+              "url": "https://docs.squidex.io/02-documentation/developer-guides"
+            },
+            {
+              "group": "Community",
+              "label": "Support Forum",
+              "url": "https://support.squidex.io"
+            },
+            {
+              "group": "Community",
+              "label": "GitHub",
+              "url": "https://github.com/squidex/squidex"
+            },
+            {
+              "group": "Community",
+              "label": "Status",
+              "url": "https://status.squidex.io"
+            },
+            {
+              "group": "More",
+              "label": "Squidex Cloud",
+              "url": "https://cloud.squidex.io"
+            },
+            {
+              "group": "More",
+              "label": "Website",
+              "url": "https://squidex.io"
+            },
+            {
+              "group": "More",
+              "label": "Blog",
+              "url": "https://medium.com/squidex"
+            },
+            {
+              "group": "More",
+              "label": "X (Twitter)",
+              "url": "https://twitter.com/squidexcms"
+            },
+            {
+              "group": "More",
+              "label": "LinkedIn",
+              "url": "https://www.linkedin.com/company/squidex"
+            }
+          ]
+        },
+        "copyright": {
+          "iv": "Copyright © 2026 Squidex."
+        },
+        "tocTitle": {
+          "iv": "On this page"
+        },
+        "editLabel": {
+          "iv": "Edit this page"
+        },
+        "updatedLabel": {
+          "iv": "Last updated on"
+        },
+        "byLabel": {
+          "iv": "by"
+        },
+        "previousLabel": {
+          "iv": "Previous"
+        },
+        "nextLabel": {
+          "iv": "Next"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,898 @@
+{
+  "$schema": "./../../__json/contents.json",
+  "contents": [
+    {
+      "id": "ebadf285-e57f-fd3f-78a7-3adbd8dc1a34",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Welcome to Squidex"
+        },
+        "slug": {
+          "iv": "home"
+        },
+        "description": {
+          "iv": "Let's get started with Squidex."
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='what-is-squidex'>What is Squidex?</h2><p>Squidex is a content management hub or content management system (CMS). A central place to manage all your content.</p><p>For example:</p><ul><li>Dynamic elements for your mobile Apps.</li><li>Blog posts and articles for your website.</li><li>Configuration data for your backend.</li><li>Rich and structured data for your applications.</li></ul><p>In contrast to a traditional CMS, Squidex is headless and does not provide the front end. This frees you up to choose a technology of your choice to create a thoroughly awesome user experience!</p><h2 id='how-to-get-started'>How to Get Started?</h2><p>Pick the path that matches what you want to do:</p><h3 id='cloud'>🚀 Start immediately with Squidex Cloud</h3><p>Sign up for the hosted version, create your first App from a starter sample and connect it to a frontend.</p><p>➡️ <a href='/squidex-cloud'>Get started with Squidex Cloud</a></p><h3 id='install'>🖥️ Install Squidex on your own machines</h3><p>Follow our installation instructions to install Squidex on your own hardware or cloud provider.</p><p>➡️ <a href='/installation'>Installation instructions</a></p><h3 id='contribute'>🛠️ Contribute as a developer</h3><p>Check out our contributor guide with instructions on how to build, run and extend Squidex.</p><p>➡️ <a href='https://docs.squidex.io/01-getting-started/contributing-and-developing'>Contributing and developing</a></p><h2 id='popular-topics'>Popular Topics</h2><ul><li><a href='/introduction-and-use-case'>Introduction and Use Case</a> — the FoodCrunch sample project that the examples throughout the docs refer to.</li><li><a href='/api-overview'>API overview</a> — query and manage content over REST and GraphQL.</li><li><a href='/schemas'>Schemas</a> — model your content.</li><li><a href='/rules'>Rules</a> — react to content changes with webhooks and integrations.</li><li><a href='/scripting'>Scripting</a> — add custom validation and security logic.</li><li><a href='https://docs.squidex.io/02-documentation/software-development-kits'>SDKs</a> — client libraries for .NET, TypeScript, Java, PHP, Python and Go.</li></ul><h2 id='need-help'>Need Help?</h2><p>Ask a question or report an issue on the <a href='https://support.squidex.io'>Squidex support forum</a>.</p>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-27T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "Sebastian"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/README.md"
+        },
+        "nextTitle": {
+          "iv": "Squidex Cloud"
+        },
+        "nextUrl": {
+          "iv": "/squidex-cloud"
+        }
+      }
+    },
+    {
+      "id": "1a0f5282-9afc-1973-b780-19301fa435db",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Squidex Cloud"
+        },
+        "slug": {
+          "iv": "squidex-cloud"
+        },
+        "description": {
+          "iv": "Quickly get started with Squidex by using Squidex Cloud hosted by us."
+        },
+        "breadcrumbs": {
+          "iv": [
+            "Getting Started",
+            "Squidex Cloud"
+          ]
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "rich-text",
+              "text": "<p>We provide an SaaS version hosted by us for anyone who wishes to quickly start using Squidex without the hassle of installation, configuration, maintenance etc. You can get started for free and move along as your needs increase.</p><p>To install Squidex yourself click <a href='/installation'>here</a> for installation instructions available for various platforms.</p><h2 id='signing-up-for-squidex-cloud'>Signing up for Squidex Cloud</h2><ol><li>Start by navigating to <a href='https://cloud.squidex.io'>https://cloud.squidex.io</a>.</li><li>Click <strong>Login to Squidex</strong> (1) and then select <strong>Signup</strong> (2). Use one of the Identity providers such as GitHub, Google or Microsoft to signup to Squidex.</li></ol>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "b0fb4da8-cec6-6503-6ff9-67394a7ba4e4"
+              ],
+              "alt": "Signup to Squidex"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<ol start='3'><li>In the following steps you will be prompted to sign in and authorize Squidex with your identity provider. Upon successful signup, you are logged in to Squidex dashboard (you may have to login again, if required).</li></ol><h2 id='using-squidex-cloud'>Using Squidex Cloud</h2><p>You can now start with an empty App (click <a href='https://docs.squidex.io/02-documentation/concepts/apps'>here</a> to read what an App in Squidex is) or select one of the starter Apps that we provide. Starter Apps come with sample schema(s) and some sample content, they help you to quickly get started using Squidex.</p><p>In the following example, we will use the hotel website to quickly create an App.</p><ol><li>Click <strong>Create App</strong> on the start page.</li><li>Enter a unique <strong>Name</strong>. If an App name is already taken in Squidex Cloud, you have to choose a different one.</li><li>Choose the template <strong>Hotel Website</strong> and click <strong>Create</strong>.</li></ol>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "f1069763-b35f-355a-7aae-b129eef0ea66"
+              ],
+              "alt": "Create an App from a template"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<ol start='4'><li>Click on the newly created App to access it.</li><li>You can now explore the pre-populated schemas and content and make modifications / additions to them. For a better understanding we highly recommend looking at the <a href='https://docs.squidex.io/02-documentation/concepts'>documentation</a>.</li><li>At this point the App is ready to be used with a frontend of your choice. The guide <a href='https://docs.squidex.io/01-getting-started/quick-start-guides/run-a-starter'>Run a Starter</a> connects it to a complete website with Next.js, React, Angular, Vue, ASP.NET Core, Go, Java, PHP or Python.</li></ol>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-27T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "Sebastian"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/01-getting-started/squidex-cloud.md"
+        },
+        "previousTitle": {
+          "iv": "Welcome to Squidex"
+        },
+        "previousUrl": {
+          "iv": "/"
+        },
+        "nextTitle": {
+          "iv": "Quick Start Guides"
+        },
+        "nextUrl": {
+          "iv": "/quick-start-guides"
+        }
+      }
+    },
+    {
+      "id": "ae80d27d-d76a-2b75-21f2-fa5b425aa3d6",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Quick Start Guides"
+        },
+        "slug": {
+          "iv": "quick-start-guides"
+        },
+        "description": {
+          "iv": "Learn How to Quickly Get Started With Squidex"
+        },
+        "breadcrumbs": {
+          "iv": [
+            "Getting Started",
+            "Quick Start Guides"
+          ]
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "rich-text",
+              "text": "<p>The fastest way to see Squidex working is to run a <strong>starter</strong>: a complete website with example content that you can use as the starting point for your own project. You create an App from a template, download the code for your framework and enter the name of your App.</p><p><strong>Who this is for:</strong> front-end and full-stack developers who want a concrete, working result first. If you prefer a deeper, decision-by-decision build, see the <a href='https://docs.squidex.io/02-documentation/developer-guides/tutorials'>Tutorials</a> instead.</p><p>➡️ <a href='https://docs.squidex.io/01-getting-started/quick-start-guides/run-a-starter'>Run a Starter</a></p><h2 id='choose-your-starter'>Choose Your Starter</h2><table><thead><tr><th>Starter</th><th>What it shows</th></tr></thead><tbody><tr><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel'>Hotel</a></td><td>Website of a hotel group with a journal in two languages: pages built from components, references, search and paging, hotels inside of rich text, a custom editor and a form that creates content.</td></tr><tr><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile'>Profile</a></td><td>Personal profile on a single page. The simple starter to learn the basics.</td></tr><tr><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/compose'>Compose</a></td><td>Landing pages that editors build with drag and drop inside of Squidex. Only for React.</td></tr><tr><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/editor'>Editor</a></td><td>Minimal custom editor for your own ideas. For Angular, React and Vue.</td></tr></tbody></table>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "a312e7b8-2bce-e23a-bd41-acd34f31d18d"
+              ],
+              "alt": "Screenshot of the hotel starter",
+              "url": "https://github.com/Squidex/squidex-samples/tree/master/starters/hotel"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='choose-your-framework'>Choose Your Framework</h2><p>The hotel and the profile look the same in every framework:</p><table><thead><tr><th>Framework</th><th>Hotel</th><th>Profile</th><th>Requests to Squidex</th></tr></thead><tbody><tr><td>Next.js</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/nextjs'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/nextjs'>Code</a></td><td>On the server</td></tr><tr><td>ASP.NET Core MVC</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/csharp-controller'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/csharp-controller'>Code</a></td><td>On the server</td></tr><tr><td>ASP.NET Core Razor Pages</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/csharp-pages'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/csharp-pages'>Code</a></td><td>On the server</td></tr><tr><td>Go</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/go'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/go'>Code</a></td><td>On the server</td></tr><tr><td>Java with Spring Boot</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/java'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/java'>Code</a></td><td>On the server</td></tr><tr><td>PHP with Laravel</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/php'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/php'>Code</a></td><td>On the server</td></tr><tr><td>Python with Django</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/python'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/python'>Code</a></td><td>On the server</td></tr><tr><td>React</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/react'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/react'>Code</a></td><td>In the browser</td></tr><tr><td>Angular</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/angular'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/angular'>Code</a></td><td>In the browser</td></tr><tr><td>Vue</td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel/vue'>Code</a></td><td><a href='https://github.com/Squidex/squidex-samples/tree/master/starters/profile/vue'>Code</a></td><td>In the browser</td></tr></tbody></table><p>The versions with a server keep the <em>Client Secret</em> private. In the hotel starter, only they contain the preview of drafts, live updates, the feed and the sitemap.</p><p>If you use another framework, implement the <a href='https://github.com/Squidex/squidex-samples/tree/master/starters/hotel#specification'>specification of the hotel starter</a>. It describes all pages and queries.</p>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-27T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "Sebastian"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/01-getting-started/quick-start-guides/README.md"
+        },
+        "previousTitle": {
+          "iv": "Squidex Cloud"
+        },
+        "previousUrl": {
+          "iv": "/squidex-cloud"
+        },
+        "nextTitle": {
+          "iv": "Run a Starter"
+        },
+        "nextUrl": {
+          "iv": "https://docs.squidex.io/01-getting-started/quick-start-guides/run-a-starter"
+        }
+      }
+    },
+    {
+      "id": "f309b963-7a02-e602-b5b8-07fb43a5105f",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Introduction and Use Case"
+        },
+        "slug": {
+          "iv": "introduction-and-use-case"
+        },
+        "description": {
+          "iv": "A Brief Introduction to Squidex and a Use Case"
+        },
+        "breadcrumbs": {
+          "iv": [
+            "Documentation",
+            "Introduction and Use Case"
+          ]
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "rich-text",
+              "text": "<p>Most of the documentation illustrates features with a single, shared example: a fictional company called <strong>FoodCrunch</strong>. The schemas, fields and sample data defined on this page are what the examples throughout the Concepts and Developer Guides refer to — so this is the page to read first, and to keep open alongside the others.</p><p>By the end of this page you will know the two schemas used across the docs (<code>magazine</code> and <code>startups</code>), the fields on each, how a content item looks as JSON, and the people and roles involved.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>We recommend opening this use case alongside the documentation, so you don't need to keep switching back and forth!</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='the-company'>The Company</h2><p>The user is the Lead Developer and CTO of a mid-size news magazine called \"<em>FoodCrunch</em>\", a magazine for everything surrounding food startups. It has just over 100 employees speaking 14 different languages. The editors and content authors write articles, news and other types of editorial content. In addition to that, the magazine also maintains a database called \"<em>FoodBase</em>\" with information about all startups in the food industry and information on topics such as co-founders, investment rounds and more.</p><p>Therefore, for this use case, the team has created one project in Squidex for all content, assets and settings and invited all developers and content editors to the project to work together. In Squidex we call this an \"App\".</p><p><a href='https://docs.squidex.io/02-documentation/concepts/apps'>Apps</a></p><h2 id='the-content-structure'>The Content Structure</h2><p>The structure of the content is defined by schemas in Squidex. In this section, we describe the different content types for our use case. Read more about schemas here:</p><p><a href='/schemas'>schemas</a></p><h3 id='editorial-content'>Editorial Content</h3><p>The CTO has decided to have a single structure for all editorial content. After bringing everybody to the table, the developers and editors have confirmed what information they need for each type of content. Even though the <em>FoodCrunch</em> website is available in four different languages, the team writes editorial content in one language.</p><p>This schema is called <code>magazine</code> and has the following fields.</p><table><thead><tr><th>Name</th><th>Type</th><th>Localizable</th><th>Description</th></tr></thead><tbody><tr><td><code>slug</code></td><td>String</td><td>No</td><td>A single slug for Google friendly URLs.</td></tr><tr><td><code>title</code></td><td>String</td><td>No</td><td>The title of the editorial content.</td></tr><tr><td><code>content</code></td><td>String</td><td>No</td><td>The actual content.</td></tr><tr><td><code>content-type</code></td><td>String</td><td>No</td><td>The type of the content, e.g. \"Article\" or \"News\".</td></tr><tr><td><code>startup</code></td><td>Reference</td><td>No</td><td>A reference to the startup in the database.</td></tr><tr><td><code>image</code></td><td>Assets</td><td>No</td><td>One or more teaser images.</td></tr></tbody></table><h3 id='startup-database'>Startup Database</h3><p>The startup database is maintained in multiple languages, so that entries can be reference in the languages from all articles, independent from the language they are written in.</p><p>This schema is called <code>startups</code> and has the following fields.</p><table><thead><tr><th>Name</th><th>Type</th><th>Localizable</th><th>Description</th></tr></thead><tbody><tr><td><code>slug</code></td><td>String</td><td>No</td><td>A single slug for Google friendly URLs.</td></tr><tr><td><code>name</code></td><td>String</td><td>No</td><td>The name of the startup.</td></tr><tr><td><code>description</code></td><td>String</td><td>Yes</td><td>The description of the startup.</td></tr><tr><td><code>funding</code></td><td>Number</td><td>No</td><td>The total funding in millions (USD).</td></tr><tr><td><code>founded</code></td><td>String</td><td>No</td><td>The year the startup has been founded.</td></tr><tr><td><code>founders</code></td><td>Array</td><td>No</td><td>The founders as list of name and position.</td></tr><tr><td><code>tags</code></td><td>Tags</td><td>No</td><td>A list of tags for search.</td></tr><tr><td><code>location</code></td><td>Geolocation</td><td>No</td><td>The geolocation of the headquarter.</td></tr><tr><td><code>metadata</code></td><td>JSON</td><td>No</td><td>Unstructured metadata.</td></tr><tr><td><code>givenUp</code></td><td>Boolean</td><td>No</td><td>Indicates whether the startup has given up.</td></tr></tbody></table><h3 id='json-structure'>JSON Structure</h3><p>If you are a content editor, you can skip this section.</p><p>We use JSON to represent content in the database and API. Each content item is one document and the values of all fields are just called \"<em>content data</em>\" or \"<em>data</em>\". As Squidex supports localized fields, we need a way to structure these localized fields as well as the non-localized fields. In Squidex we have decided to use a common structure for this purpose. Therefore, our content takes the following shape:</p><pre><code>// magazine\n{\n    // Additional metadata, such as content id.\n    \"data\": {\n        \"slug\": { \"iv\": \"sustainable-eating-by-foodco\" },\n        \"title\": { \"iv\": \"Sustainable eating by FoodCo\" },\n        \"content\": { \"iv\": \"Introducing FoodCo, the latest player in the food industry. FoodCo aims to revolutionize the way we eat. Their innovative products and focus on sustainability have already garnered attention from foodies and investors alike. Stay tuned for what's cooking next!\" },\n        \"content-type\": { \"iv\": \"Article\" },\n        \"startup\": { \"iv\": [\"3a20690a-c40b-44bc-832e-0a6e3e708d93\"] },\n        \"image\": { \"iv\": [\"287a2948-8992-4e65-990f-3ee486c9a4b5\"] }\n    }\n}\n\n// startups\n{\n    // Additional metadata, such as content id.\n    \"data\": {\n        \"slug\": { \"iv\": \"foodco\" },\n        \"name\": { \"iv\": \"FoodCo\" },\n        \"description\": { \"en\": \"Sustainable eating products\", \"de\": null },\n        \"stage\": { \"iv\": \"Early\" },\n        \"founded\": { \"iv\": 2019 },\n        \"funding\": { \"iv\": 234 },\n        \"founders\": { \"iv\": [{ \"name\": \"John Doe\", \"position\": \"CEO\" }] },\n        \"tags\": { \"iv\": [\"sustainability\"] },\n        \"location\": { \"iv\": { \"latitude\": 32.0237703, \"longitude\": -92.0390231 } },\n        \"metadata\": { \"iv\": null },\n        \"givenUp\": { \"iv\": false }\n    }\n}</code></pre><p>As you can see, we need a JSON object for our localized fields. To use a generalized structure, all objects have an <code>iv</code> (which stands for invariant) key, used for localized fields. Read more about the reasoning in the section concerning localization:</p><p><a href='https://docs.squidex.io/02-documentation/concepts/localization'>Localization</a></p><h2 id='people-and-roles'>People and Roles</h2><p>The following people work together with Squidex to bring content to a website.</p><ul><li><strong>Developers</strong> work together to bring new features to a website. Their responsibilities are to define the schemas in Squidex and to implement the business roles with Workflows and Permissions. To make it easier for them to find and fix bugs on the website, they also have full control of the content itself.</li><li><strong>Editors</strong> are responsible for writing the articles in different languages and conducting research for preparation of articles. As false information is a big deal in the news industry, Editors are not allowed to publish the content itself.</li><li><strong>Reviewers</strong> check the content before it gets published for spelling, grammar and the accuracy of facts, as well as reviewing other information in the content.</li><li><strong>Publishers</strong> work together with marketing and social media to decide when content should go live. They can also publish reviewed content but don't create any content themselves.</li></ul>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-07T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "Sebastian Stehle"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/02-documentation/introduction-and-use-case.md"
+        },
+        "previousTitle": {
+          "iv": "Roadmap"
+        },
+        "previousUrl": {
+          "iv": "https://docs.squidex.io/01-getting-started/roadmap"
+        },
+        "nextTitle": {
+          "iv": "Glossary"
+        },
+        "nextUrl": {
+          "iv": "/glossary"
+        }
+      }
+    },
+    {
+      "id": "46bb3815-3a95-afa6-bcc4-ce8c5bf052a7",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Glossary"
+        },
+        "slug": {
+          "iv": "glossary"
+        },
+        "description": {
+          "iv": "Definitions of the core Squidex terms used throughout the documentation."
+        },
+        "breadcrumbs": {
+          "iv": [
+            "Documentation",
+            "Glossary"
+          ]
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "rich-text",
+              "text": "<p>A quick reference to the terms used across the documentation. Each entry links to the page where the concept is explained in full.</p><h3 id='app'>App</h3><p>The top-level container for everything you build: schemas, content, assets, settings and collaborators. An App's name is part of every API URL and cannot be changed later. See <a href='https://docs.squidex.io/02-documentation/concepts/apps'>Apps</a>.</p><h3 id='team'>Team</h3><p>A grouping of several Apps that share one subscription and sign-in configuration. An App can be transferred to a team. See <a href='https://docs.squidex.io/02-documentation/concepts/teams'>Teams</a>.</p><h3 id='schema'>Schema</h3><p>The definition of a content type — a set of typed fields. Content can only be created against a published schema. See <a href='/schemas'>Schemas</a>.</p><h3 id='content-item'>Content item</h3><p>A single record that follows a schema, with a version and a status. See <a href='https://docs.squidex.io/02-documentation/concepts/content'>Content</a>.</p><h3 id='asset'>Asset</h3><p>An uploaded file (image, video, document, …). Images can be resized and converted on the fly from URL parameters. See <a href='https://docs.squidex.io/02-documentation/concepts/assets'>Assets</a>.</p><h3 id='field'>Field</h3><p>A single typed value in a schema (string, number, reference, component, …). See the field types in <a href='/schemas#field-types'>Schemas</a>.</p><h3 id='reference'>Reference</h3><p>A field that links to other independent content items by ID. Contrast with a <strong>component</strong>, which embeds content that only exists inside its parent. See <a href='https://docs.squidex.io/02-documentation/concepts/schemas/modelling-relationships'>Modelling Relationships</a>.</p><h3 id='component'>Component</h3><p>Content defined by another schema and embedded inside a content item. A components field can hold a mix of different schemas. See <a href='https://docs.squidex.io/02-documentation/concepts/schemas/modelling-relationships#components'>Modelling Relationships</a>.</p><h3 id='partitioning'>Partitioning</h3><p>The mechanism that lets a single field hold several values under different keys — most commonly one value per language. See <a href='https://docs.squidex.io/02-documentation/concepts/localization#why-is-this-called-partitioning'>Localization</a>.</p><h3 id='iv-invariant'><code>iv</code> (invariant)</h3><p>The partition key used for <strong>non-localized</strong> fields. Localized fields use language codes (<code>en</code>, <code>de</code>, …) as keys instead. See <a href='https://docs.squidex.io/02-documentation/concepts/localization'>Localization</a>.</p><h3 id='master-fallback-language'>Master / fallback language</h3><p>The master language is the default a field falls back to when a value is missing in the requested language; a field can also have an explicit chain of fallback languages. See <a href='https://docs.squidex.io/02-documentation/concepts/localization#language-settings'>Localization</a>.</p><h3 id='rule'>Rule</h3><p>Automation that reacts to events: a <strong>trigger</strong> plus a <strong>flow</strong>. See <a href='/rules'>Rules</a>.</p><h3 id='trigger'>Trigger</h3><p>The part of a rule that decides which events it reacts to, with an optional JavaScript condition. See <a href='/rules#triggers'>Rules</a>.</p><h3 id='flow-step'>Flow / Step</h3><p>A flow is the ordered sequence of <strong>steps</strong> a rule runs when its trigger matches; each step performs one operation (webhook, email, search indexing, …). See <a href='/rules#flows-and-steps'>Rules</a>.</p><h3 id='enriched-event'>Enriched event</h3><p>An event expanded with the full data needed to run a flow (content data, user, app and schema info). See <a href='/rules#flow-execution'>Flow execution</a>.</p><h3 id='workflow'>Workflow</h3><p>The set of statuses a content item can have and the transitions allowed between them. See <a href='https://docs.squidex.io/02-documentation/concepts/workflows'>Workflows</a>.</p><h3 id='client'>Client</h3><p>An application identity that authenticates against the API with a client ID and secret, assigned a role. See <a href='https://docs.squidex.io/02-documentation/developer-guides/api-overview/authentication'>Authentication</a>.</p><h3 id='contributor'>Contributor</h3><p>A person invited to an App, assigned a role that controls what they can do. See <a href='https://docs.squidex.io/02-documentation/concepts/permissions'>Roles &amp; Permissions</a>.</p><h3 id='role-permission'>Role / Permission</h3><p>A permission is a fine-grained, dot-notation grant; a role bundles permissions and is assigned to contributors and clients. See <a href='https://docs.squidex.io/02-documentation/concepts/permissions'>Roles &amp; Permissions</a>.</p><h3 id='singleton'>Singleton</h3><p>A schema that has exactly one content item with a fixed ID — useful for global settings. See <a href='https://docs.squidex.io/02-documentation/concepts/schemas/modelling-relationships#singleton-settings-schemas'>Modelling Relationships</a>.</p>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-07T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "Sebastian Stehle"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/02-documentation/glossary.md"
+        },
+        "previousTitle": {
+          "iv": "Introduction and Use Case"
+        },
+        "previousUrl": {
+          "iv": "/introduction-and-use-case"
+        },
+        "nextTitle": {
+          "iv": "Concepts"
+        },
+        "nextUrl": {
+          "iv": "https://docs.squidex.io/02-documentation/concepts"
+        }
+      }
+    },
+    {
+      "id": "4f84452d-413e-070f-75a8-7e60f9454af9",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "API"
+        },
+        "slug": {
+          "iv": "api-overview"
+        },
+        "description": {
+          "iv": "An Overview of the Different APIs"
+        },
+        "breadcrumbs": {
+          "iv": [
+            "Documentation",
+            "Developer Guides",
+            "API"
+          ]
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "callout",
+              "kind": "tip",
+              "title": "New to the examples?",
+              "text": "<p>These examples use the <strong>FoodCrunch</strong> sample project — see <a href='/introduction-and-use-case'>Introduction and Use Case</a> for the schemas and data they refer to.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "Base URL",
+              "text": "<p>The examples throughout the documentation use the Squidex Cloud base URL <code>https://cloud.squidex.io</code>. If you run a self-hosted installation, replace it with your own domain (for example <code>https://squidex.my-company.com</code>) in every URL.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='introduction'>Introduction</h2><p>With the API you can:</p><ul><li>Create, change or query your content.</li><li>Upload, download or query assets.</li><li>Create complex queries with the GraphQL endpoint.</li><li>Execute all management operations such as creating Apps, schemas, rules and update settings.</li></ul><p>The Management UI uses the same API endpoints. If you can perform an action manually you can also perform the same action with code.</p><p>The next paragraph will give you a short introduction about the different API endpoints. There are also some useful links to additional pages about specific aspects of the API.</p><h2 id='api-endpoints'>API Endpoints</h2><p>Technically, the API has only a single endpoint, but the API is distributed in several parts, with different principles and generated documentations.</p><h3 id='content-api'>Content API</h3><p>Each App has its own content API. The documentation is generated when you change your schemas and is tailored for your content structure. The documentation is cached and it might take a few minutes to be able to use the newest version for your App and schemas.</p><p>You can find the link to your Content API in the API section of the Management UI.</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "5b265d9b-6256-7d7f-bf13-e367b42499c4"
+              ],
+              "alt": "Content API"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>For example, this this is the Content API for the App that serves the content for the Squidex website:</p><p><a href='https://cloud.squidex.io/api/content/squidex-website/docs'>the squidex-website API docs</a></p><h3 id='content-graphql-api'>Content GraphQL API</h3><p>For a practical guide to querying — filtering, paging, resolving references and assets, and components — see the dedicated <a href='https://docs.squidex.io/02-documentation/developer-guides/api-overview/graphql'>GraphQL</a> page.</p><p>The <a href='https://graphql.org'>GraphQL</a> endpoint is also generated per App. The documentation is provided by GraphiQL, an integrated, interactive query editor. This endpoint can be used to query content items and assets, and to create, update and delete content items with <a href='#mutations'>mutations</a>. The generated schema is cached for each API, with a time to live (TTL) of 10 minutes. Therefore, it can take up to 10 minutes before schema changes are reflected in the GraphQL endpoint.</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "57c48a20-0f9c-a5ff-417d-0dfb20f23e8a"
+              ],
+              "alt": "GraphQL"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h4 id='mutations'>Mutations</h4><p>In addition to queries, the GraphQL endpoint can create, update and delete content items. Like the query fields, the mutation fields are <strong>generated from your schemas</strong>, so the exact field names and input types are always visible in the interactive GraphiQL explorer for your App.</p><p>For each schema the following mutations are generated. The example field names below are for a schema named <code>blog</code>; <code>!</code> marks a required argument.</p><table><thead><tr><th>Mutation</th><th>Arguments</th><th>Description</th></tr></thead><tbody><tr><td><code>createBlogContent</code></td><td><code>data!</code>, <code>publish</code>, <code>status</code>, <code>id</code></td><td>Create a content item. Set <code>publish: true</code> to publish it immediately.</td></tr><tr><td><code>updateBlogContent</code></td><td><code>id</code>, <code>data!</code>, <code>expectedVersion</code></td><td>Update the data of a content item.</td></tr><tr><td><code>upsertBlogContent</code></td><td><code>id!</code>, <code>data!</code>, <code>publish</code>, <code>patch</code>, <code>status</code>, <code>expectedVersion</code></td><td>Create the content item, or update it if it already exists.</td></tr><tr><td><code>patchBlogContent</code></td><td><code>id</code>, <code>data!</code>, <code>expectedVersion</code></td><td>Update individual fields of a content item.</td></tr><tr><td><code>changeBlogContent</code></td><td><code>id!</code>, <code>status!</code>, <code>dueTime</code>, <code>expectedVersion</code></td><td>Change the status of a content item, e.g. to publish it. <code>dueTime</code> schedules it.</td></tr><tr><td><code>deleteBlogContent</code></td><td><code>id!</code>, <code>expectedVersion</code></td><td>Delete a content item.</td></tr></tbody></table>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p><code>createBlogContent</code> and the update/patch mutations accept an <code>id</code>, which is optional for create and update/patch (Squidex generates one when omitted). The <code>data</code> argument has the same shape as the content JSON, so every field is partitioned by language (<code>iv</code> for non-localized fields).</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>A simple example that creates and immediately publishes a blog post:</p><pre><code>mutation {\n  createBlogContent(\n    data: {\n      title: { iv: \"Sustainable eating by FoodCo\" }\n      text: { iv: \"...\" }\n    }\n    publish: true\n  ) {\n    id\n    version\n    data {\n      title { iv }\n    }\n  }\n}</code></pre>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "tip",
+              "title": "Optimistic concurrency",
+              "text": "<p>Pass <code>expectedVersion</code> with the version you expect the content to have, and the mutation fails if the item has been changed in the meantime. Omit it (the default is \"any version\") to skip the check.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h3 id='general-api'>General API</h3><p>The rest of the API is the same for all your Apps. This includes endpoints to query and manipulate Apps, schemas, assets, rules and all settings.</p><p>For Squidex Cloud, the generated documentation can be found at:</p><p><a href='https://cloud.squidex.io/api/docs'>the Squidex API documentation</a></p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "cb4d8ae8-2e9f-a012-63b8-ea2e92bff3b6"
+              ],
+              "alt": "General API"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='exporting-content'>Exporting content</h2><p>You can export all content items of a schema to a <strong>CSV</strong> or <strong>JSON</strong> file. The export runs as a background job; the equivalent UI is described in <a href='https://docs.squidex.io/02-documentation/concepts/content/export'>Exporting Content</a>.</p><p>Start an export with:</p><p><code>POST /api/apps/{app}/schemas/{schema}/contents/export</code></p><table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>format</code></td><td>string</td><td><code>Csv</code> or <code>Json</code>.</td></tr><tr><td><code>unpublished</code></td><td>boolean</td><td>Export the latest version of each item instead of only the published version.</td></tr><tr><td><code>fields</code></td><td>string</td><td>Optional, comma-separated list of columns, e.g. <code>id, Title=data.title.iv</code>.</td></tr></tbody></table><p>Example:</p><pre><code>curl -X POST \\\n  https://cloud.squidex.io/api/apps/{app}/schemas/{schema}/contents/export \\\n  -H \"Authorization: Bearer {token}\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{ \"format\": \"Csv\", \"unpublished\": false, \"fields\": \"id, Title=data.title.iv\" }'</code></pre><p>The endpoint returns <code>204 No Content</code> and queues a background job. Poll the jobs of the app with <code>GET /api/apps/{app}/jobs</code>; each finished export job exposes a <code>download</code> link under <code>_links</code> that serves the generated file.</p><h2 id='bulk-operations'>Bulk operations</h2><p>Instead of one request per content item, you can create, change or delete many items in a single call. This is the fastest way to import data or to apply the same change to a set of items.</p><p><code>POST /api/content/{app}/{schema}/bulk</code></p><p>The body contains a list of <code>jobs</code>; each job carries its own update <code>type</code>:</p><table><thead><tr><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>Upsert</code></td><td>Create the item, or update it if an item with the given <code>id</code> already exists.</td></tr><tr><td><code>Create</code></td><td>Create a new item.</td></tr><tr><td><code>Update</code></td><td>Replace the data of an existing item.</td></tr><tr><td><code>Patch</code></td><td>Update only the fields that are present in <code>data</code>, leaving the rest untouched.</td></tr><tr><td><code>ChangeStatus</code></td><td>Move the item to another <code>status</code> (for example to publish it), optionally at a <code>dueTime</code>.</td></tr><tr><td><code>Delete</code></td><td>Delete the item. Set <code>permanent: true</code> to delete it irreversibly.</td></tr><tr><td><code>Validate</code></td><td>Validate the item without changing it.</td></tr></tbody></table><p>Each job accepts the following fields:</p><table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>type</code></td><td>string</td><td>One of the update types above.</td></tr><tr><td><code>id</code></td><td>string</td><td>The ID of the item to change. Optional for <code>Create</code>/<code>Upsert</code> (Squidex generates one).</td></tr><tr><td><code>query</code></td><td>object</td><td>An alternative to <code>id</code>: a query that selects the items to change (see <a href='https://docs.squidex.io/02-documentation/developer-guides/api-overview/api'>Querying</a>).</td></tr><tr><td><code>data</code></td><td>object</td><td>The content data, partitioned by language, for <code>Upsert</code>, <code>Create</code>, <code>Update</code> and <code>Patch</code>.</td></tr><tr><td><code>status</code></td><td>string</td><td>The target status for <code>ChangeStatus</code> and <code>Upsert</code>.</td></tr><tr><td><code>dueTime</code></td><td>string</td><td>Optional ISO-8601 time to schedule a status change instead of applying it immediately.</td></tr><tr><td><code>permanent</code></td><td>boolean</td><td>Delete the item permanently instead of soft-deleting it (for <code>Delete</code>).</td></tr><tr><td><code>expectedCount</code></td><td>number</td><td>The number of items a <code>query</code> is expected to match; raise it to change more than one.</td></tr><tr><td><code>expectedVersion</code></td><td>number</td><td>The version the item must have, for optimistic concurrency. Defaults to \"any version\".</td></tr></tbody></table><p>The request itself also accepts a few options:</p><table><thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code>doNotScript</code></td><td>boolean</td><td>Skip schema scripts for faster inserts. Default: <code>true</code>.</td></tr><tr><td><code>doNotValidate</code></td><td>boolean</td><td>Skip validation for faster inserts. Default: <code>false</code>.</td></tr><tr><td><code>enrichRequiredFields</code></td><td>boolean</td><td>Also enrich required fields with their default values. Default: <code>false</code>.</td></tr></tbody></table><p>Example that upserts one item and publishes another:</p><pre><code>curl -X POST \\\n  https://cloud.squidex.io/api/content/{app}/{schema}/bulk \\\n  -H \"Authorization: Bearer {token}\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"jobs\": [\n      {\n        \"type\": \"Upsert\",\n        \"id\": \"1a8f...\",\n        \"data\": { \"title\": { \"iv\": \"Sustainable eating by FoodCo\" } },\n        \"status\": \"Published\"\n      },\n      {\n        \"type\": \"ChangeStatus\",\n        \"id\": \"2b9e...\",\n        \"status\": \"Published\"\n      }\n    ]\n  }'</code></pre><p>The response is an array with one result per job, each reporting the <code>contentId</code> and whether it succeeded, so you can map failures back to the job that caused them.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>The same mechanism exists for assets at <code>POST /api/apps/{app}/assets/bulk</code>, with jobs for annotating, moving and deleting assets.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='cloud-cdn'>Cloud CDN</h2><p>The Cloud version provides CDN endpoints for professional and business plans.</p><p>The CDN is implemented using <a href='https://www.fastly.com'>Fastly</a>.</p><h3 id='endpoints'>Endpoints</h3><p>There are dedicated endpoints provided for different parts of the API. The CDN isn't that valuable for management end points, such as querying schemas and settings (where you always want to retrieve the current version). Furthermore, getting the caching behavior correct to provide up-to-date information is not an easy task, so the decision has been made to provide specialized endpoints.</p><h4 id='contents-cdn'>Contents CDN</h4><p>The content CDN endpoint only provides access to your content items, including the GraphQL endpoint.</p><p>The endpoint format is: <code>https://contents.squidex.io/&lt;app&gt;/&lt;schema&gt;</code> instead of <code>https://cloud.squidex.io/api/contents/&lt;app&gt;/&lt;schema&gt;</code>.</p><h4 id='assets-cdn'>Assets CDN</h4><p>The assets CDN endpoint only provides access to your content items and should be used for images.</p><p>The endpoint format is <code>https://contents.squidex.io/&lt;app&gt;/&lt;asset-id&gt;</code> instead of <code>https://cloud.squidex.io/api/assets/&lt;app&gt;/&lt;asset-id&gt;</code>.</p><h3 id='how-caching-works'>How Caching works</h3><p>In general caching only works for GET requests.</p><p>Therefore, you will not leverage the caching system of the CDN provider when you query content items using GraphQL and POST requests. However, the GraphQL specification and our implementation supports <a href='https://graphql.org/learn/serving-over-http/#http-methods-headers-and-body'>POST, as well as GET</a>.</p><p>The CDN provider uses the URL and the authentication states as cache keys. When you make requests with a user access token, the bearer token is used as an additional cache key. When the bearer token is created for an App client, the name of the client is used. This means that when you create a new access token for the client and then repeat the request again, you will get the cached version because the name of the client has not changed.</p><p>In addition to that, we make use of <a href='https://docs.fastly.com/en/guides/purging-api-cache-with-surrogate-keys'>surrogate keys</a>. Surrogate keys are an HTTP response header that contain IDs that make up the HTTP response. For example, when you retrieve a single content item, the response is dependent upon the content item itself, the related schema and the App it belongs to. Therefore, we also add the App ID and schema ID together with the content ID as a response header. When the App or schema ID is changed we send a purge notification to the CDN provider to delete all cached entries that contains the changed ID. This means that changing App settings such as roles, contributors and clients, purges all cached content items. This is useful when you restrict a client's permissions.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>Surrogate keys header has a limitation of 16KB. Therefore, we can only serve around 400 keys.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h3 id='pricing'>Pricing</h3><p>The same pricing structures as described in the next paragraph are applied but the costs for cached requests are reduced by 50%.</p><h2 id='cloud-costs'>Cloud Costs</h2><p>The pricing for the Cloud version mainly depends on the number of API calls but not all API endpoints have associated costs:</p><table><thead><tr><th>Action</th><th>Costs</th></tr></thead><tbody><tr><td>Query apps / Modify apps</td><td>0 / 1</td></tr><tr><td>Query schemas / Modify schemas</td><td>0 / 1</td></tr><tr><td>Query clients / Modify clients</td><td>0 / 1</td></tr><tr><td>Query contributors / Modify contributors</td><td>0 / 1</td></tr><tr><td>Query languages / Modify languages</td><td>0 / 1</td></tr><tr><td>Query patterns / Modify patterns</td><td>0 / 1</td></tr><tr><td>Query roles / Modify roles</td><td>0 / 1</td></tr><tr><td>Query histories</td><td>0</td></tr><tr><td>Query rules / Modify rules</td><td>1 / 1</td></tr><tr><td>Query rule events / Modify rule events</td><td>0 / 0</td></tr><tr><td>Query workflows / Modify workflows</td><td>0 / 1</td></tr><tr><td>Query assets / Modify assets</td><td>1 / 1</td></tr><tr><td>Query asset folders / Modify asset folders</td><td>1 / 1</td></tr><tr><td>Query asset content</td><td>0.5</td></tr><tr><td>Query contents</td><td>1</td></tr><tr><td>Query contents with GraphQL</td><td>2</td></tr><tr><td>Modify contents</td><td>1</td></tr></tbody></table><p>Modifications include creations, updates and deletions.</p><h2 id='additional-reference'>Additional Reference</h2><p>If you want to jump into the details of how to use the API, the following articles can be helpful.</p><h3 id='postman'>How to Get Started with Postman</h3><p><a href='https://docs.squidex.io/02-documentation/developer-guides/api-overview/postman'>Getting started with Postman</a></p><h3 id='access-token'>How to Retrieve an Access Token</h3><p><a href='https://docs.squidex.io/02-documentation/developer-guides/api-overview/authentication'>Authentication</a></p><h3 id='query-system'>How to Use the Query System to Filter Content</h3><p><a href='https://docs.squidex.io/02-documentation/developer-guides/api-overview/api'>Querying and filtering content</a></p><h3 id='graphql'>How to Query Content with GraphQL</h3><p><a href='https://docs.squidex.io/02-documentation/developer-guides/api-overview/graphql'>GraphQL</a></p><h3 id='assets'>How to Download and Resize Assets</h3><p><a href='https://docs.squidex.io/02-documentation/developer-guides/api-overview/assets-api'>Assets API</a></p><h3 id='errors'>How Errors and Status Codes Work</h3><p><a href='https://docs.squidex.io/02-documentation/developer-guides/api-overview/errors'>Errors and Status Codes</a></p>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-07T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "Sebastian Stehle"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/02-documentation/developer-guides/api-overview/README.md"
+        },
+        "previousTitle": {
+          "iv": "Developer Guides"
+        },
+        "previousUrl": {
+          "iv": "https://docs.squidex.io/02-documentation/developer-guides"
+        },
+        "nextTitle": {
+          "iv": "Authentication"
+        },
+        "nextUrl": {
+          "iv": "https://docs.squidex.io/02-documentation/developer-guides/api-overview/authentication"
+        }
+      }
+    },
+    {
+      "id": "75ab7794-bdf6-498d-2e4c-6ad92674a1b1",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Schemas"
+        },
+        "slug": {
+          "iv": "schemas"
+        },
+        "description": {
+          "iv": "Schemas Define the Structure of Your Content."
+        },
+        "breadcrumbs": {
+          "iv": [
+            "Documentation",
+            "Concepts",
+            "Schemas"
+          ]
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "callout",
+              "kind": "tip",
+              "title": "New to the examples?",
+              "text": "<p>These examples use the <strong>FoodCrunch</strong> sample project — see <a href='/introduction-and-use-case'>Introduction and Use Case</a> for the schemas and data they refer to.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='introduction'>Introduction</h2><p>Schemas define the structure of your content. Creating one or more schemas to organize your content is usually the first step after creating an App.</p><p>There can be more than 1 schema in an App.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "tip",
+              "title": "tip",
+              "text": "<p>This page describes every field <em>type</em>. For guidance on how to structure content that relates to other content — references vs. components vs. arrays, one-to-many and many-to-many, singletons and hierarchies — see <a href='https://docs.squidex.io/02-documentation/concepts/schemas/modelling-relationships'>Modelling Relationships</a>. To hide, disable or require fields depending on the values of other fields, see <a href='https://docs.squidex.io/02-documentation/concepts/schemas/field-rules'>Field Rules</a>.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>To create a schema click <strong>+</strong> (1) button under Schemas, give it a <strong>Name</strong> (2) and select the <strong>Type</strong> (3). Click <strong>Create</strong> (4).</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "4345c128-8174-9ae3-0238-276fb26bb58e"
+              ],
+              "alt": "Creating a schema"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>A schema consists of multiple fields of various data types. Each field in a schema is identified by the following important properties:</p><table><thead><tr><th>State</th><th>Immutable</th><th>Description</th></tr></thead><tbody><tr><td><strong>Name</strong></td><td>No</td><td>The name of the field in the API. It cannot be changed anymore, but you can add a optional label that is used in UI.</td></tr><tr><td><strong>Type</strong></td><td>No</td><td>The data type of this field.</td></tr><tr><td><strong>Editor</strong></td><td>Yes</td><td>Most fields have an editor, which depends on the type of the field. The editor can be changed, but it will not change the value. If you change a field editor from HTML to Markdown you will probably face issues.</td></tr><tr><td><strong>Partitioning</strong></td><td>No</td><td>Defines whether the field content is localizable and managed in multiple languages or not.</td></tr><tr><td><strong>Validation</strong></td><td>Yes</td><td>A set of validation properties, which depend on the type of the field. For example they define the maximum length of a string or the maximum number of assets you can reference.</td></tr></tbody></table><p>To create a field, click <strong>+ Add Field</strong> (1) and select the <strong>Field Type</strong> (2), give it a <strong>Name</strong> (3) and optionally select if it is a <strong>Localizable</strong> field. Click <strong>Create and close</strong> (4) when done.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>To add multiple fields simultaneously, click <strong>Create and add field</strong> or to immediately edit additional properties on the field click <strong>Create and edit field</strong>.</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "f3e0c40b-3c6f-46ad-03ee-709645a22a24"
+              ],
+              "alt": "Creating a field"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>There are additional properties that can be set in the field after it is created.</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "36eea6dd-db8d-e3cb-168c-4547d1bb8870"
+              ],
+              "alt": "An example of a schema with fields of different data types"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>The screenshot above shows the final schema of the <code>startups</code> database for <em>FoodCrunch</em>.</p><p>Furthermore, a schema has a published change. Only published schemas can have content. To publish a schema, click <strong>Published</strong>.</p><h2 id='field-states'>Field States</h2><p>A field has multiple states:</p><ol><li><strong>Enabled:</strong> This is is the default state.</li><li><strong>Disabled</strong>: The field cannot be manipulated in the Management UI. Do not use it together with the required validator, because by doing so, will not be able to update invalid content items.</li><li><strong>Hidden</strong>: The field will not be returned by the API and is only visible in the Management UI.</li><li><strong>Locked</strong>: The field cannot be updated or deleted anymore.</li></ol><p>To change the state, click on the elipsis (three dots) next to the field and select the right option.</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "353b8185-c37a-ad58-8e12-760127caea8c"
+              ],
+              "alt": "Changing the state of a field"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='field-types'>Field Types</h2><p>Field types define how a field is structured in the API and in the processing pipeline. You can define the editor for each field, so a string field can either be a HTML, text, markdown or a list of allowed values with a dropdown editor.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>If a field is not required it can also be <code>null</code> or <strong>omitted</strong>. A field is also <code>null</code> when it has been added or marked as required, after content items have already been added to the schema.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h3 id='string'>String</h3><p>A string is the most used field type and can be used for any type of text, such as product names, descriptions and additional information. It is also the most flexible field and the usage depends very much on the editor you are using:</p><ol><li><strong>HTML</strong>: With a WYSIWYG editor.</li><li><strong>Markdown</strong>: With a Markdown editor.</li><li><strong>Simple Text</strong>: With an input control for texts in one line.</li><li><strong>Multiline Text</strong>: With a TextArea control.</li><li><strong>Selection of Predefined Values</strong>: With a dropdown control or radio boxes.</li><li><strong>Rich Text</strong>: A WYSIWYG editor that stores the formatted content as HTML inside the string. For new schemas, consider the dedicated <a href='#rich-text'>Rich Text</a> field type below instead, which stores structured JSON and can render HTML, Markdown or plain text on demand.</li></ol><h4>API Representation</h4><pre><code>\"title\": {\n    \"iv\": \"Sustainable eating by FoodCo\"\n},\n// OR\n\"title\": {\n    \"iv\": null\n}</code></pre><h3 id='rich-text'>Rich Text</h3><p>A rich-text field stores formatted text - headings, lists, links, embedded images and even references to other content items - as a structured <strong>JSON document</strong> rather than as an HTML string. Because the value is structured, the API can render it to different output formats on demand, so you are not locked into HTML.</p><p>Use it for article bodies, product descriptions and any long-form content where editors need formatting. It is the structured successor to the String field's <em>Rich Text</em> and <em>HTML</em> editors.</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "01ba4ade-d6f9-0c2f-8636-6ac845331af6"
+              ],
+              "alt": "The Rich Text editor, with a formatting toolbar for headings, text styles, lists, links, embedded images and content"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>The toolbar offers headings, text styles (bold, italic, underline), block and inline code, block quotes, horizontal rules, ordered and unordered lists, links, and buttons to embed assets and references to other content items.</p><h4>API Representation</h4><p>The stored value is a node tree. The top node is a <code>doc</code>, whose <code>content</code> is a list of block nodes (paragraphs, headings, lists, ...), each with its own inline <code>content</code> and optional <code>marks</code> (bold, italic, links, ...):</p><pre><code>\"body\": {\n    \"iv\": {\n        \"type\": \"doc\",\n        \"content\": [\n            {\n                \"type\": \"paragraph\",\n                \"content\": [\n                    { \"type\": \"text\", \"text\": \"Sustainable eating by \" },\n                    { \"type\": \"text\", \"marks\": [{ \"type\": \"bold\" }], \"text\": \"FoodCo\" }\n                ]\n            }\n        ]\n    }\n},\n// OR\n\"body\": {\n    \"iv\": null\n}</code></pre><p>In addition to text, the document can embed <strong>assets</strong> and <strong>references</strong> to other content items (restrict the allowed schemas with the field's <em>Schemas</em> validation), and a <code>plainHtml</code> node to embed raw HTML directly.</p><h4>Rendering over GraphQL</h4><p>Over the <a href='/api-overview#content-graphql-api'>GraphQL API</a> a rich-text field exposes the raw JSON plus ready-to-use formats, so you can let Squidex do the conversion instead of parsing the tree yourself:</p><pre><code>{\n  queryStartupsContents {\n    flatData {\n      body {\n        value            # the raw JSON document\n        html             # rendered as HTML\n        markdown         # rendered as Markdown\n        text             # plain text, no formatting\n      }\n    }\n  }\n}</code></pre><h3 id='number'>Number</h3><p>A number can either be a point number or an integer. Typical examples of when to use numbers are quantities, IDs and prices.</p><h4>API Representation</h4><pre><code>\"fundingInMn\": {\n    \"iv\": 234\n}\n// OR\n\"fundingInMn\": {\n    \"iv\": null\n}</code></pre><h3 id='boolean'>Boolean</h3><p>Booleans have only 2 states: True or false, yes or no, 1 or 0.</p><h4>API Representation</h4><pre><code>\"givenUp\": {\n    \"iv\": false\n}\n// OR\n\"givenUp\": {\n    \"iv\": true\n}\n// OR\n\"givenUp\": {\n    \"iv\": null\n}</code></pre><h3 id='datetime'>DateTime</h3><p>Date and time in the ISO8601 standard. The format is: <code>YYYY-MM-DDTHH:mm:ssZ</code>.</p><h4>API Representation</h4><pre><code>\"foundingDate\": {\n    \"iv\": \"2021-01-10T00:00:00Z\"\n},\n// OR\n\"foundingDate\": {\n    \"iv\": null\n}</code></pre><h3 id='assets'>Assets</h3><p>Asset fields are used to maintain a list of asset IDs. You can also restrict the number of assets with a minimum and maximum limit, for example, when you want to have a single avatar or preview image for a content. You can use the IDs to load the asset. Read more <a href='https://docs.squidex.io/02-documentation/concepts'>here</a>. When you delete an asset, a clean-up process will remove the asset id from your content. This process is executed in the background to improve performance and it can take several minutes to complete. Therefore, it is highly recommended to handle cases where a piece of content has an ID added to a deleted asset.</p><h4>API Representation</h4><pre><code>\"image\": {\n    \"iv\": [\n        \"287a2948-8992-4e65-990f-3ee486c9a4b5\"\n    ]\n},\n// OR\n\"image\": {\n    \"iv\": null\n}</code></pre><h3 id='references'>References</h3><p>References fields are used to model relationships to other content items. For example, you could have a schema for products and a schema for product categories. A product has a field with references to the categories it belongs to. Both products and categories can be created, updated and managed independently. Please think about the direction of the reference very carefully. For example, a typical product may only be in very few categories, but a product category could have thousand of products. Therefore, it is not recommended to reference the products from the categories. When you delete content, a clean-up process will remove the referenced ID from all content. This process is executed in the background to improve performance and it can take several minutes to complete. This is why it's highly recommended to handle cases where a piece of content has a reference to a deleted content.</p><h4>API Representation</h4><pre><code>\"startup\": {\n    \"iv\": [\n        \"3a20690a-c40b-44bc-832e-0a6e3e708d93\"\n    ]\n},\n// OR\n\"startup\": {\n    \"iv\": null\n}</code></pre><h3 id='array'>Array</h3><p>Some content items only exist as child content for another content item. For example, a product could consist of variations such as different sizes and prices. These content items can be represented with array fields, where each item in the field has a specified structure, this is called a <strong>Nested Schema</strong>.</p><h4>API Representation</h4><pre><code>\"founders\": {\n    \"iv\": [{\n        \"name\": \"John Doe\",\n        \"position\": \"CEO\"\n    }, {\n        \"name\": \"Jane Doe\",\n        \"position\": \"CMO\"\n    }]\n},\n// OR\n\"founders\": {\n    \"iv\": null\n}</code></pre><h3 id='component'>Component</h3><p>A component is a content item (defined by another schema) that is embedded into the current content.</p><h4>API Representation</h4><pre><code>\"component1\": {\n    \"iv\": {\n        \"schemaId\": \"3e6b3c9f-6de7-44a2-bdd0-4cc6ec255480\",\n        \"title\": \"My Title\",\n        \"text\": \"My Text\"\n    }\n},\n// OR\n\"component2\": {\n    \"iv\": null\n}</code></pre><h3 id='components'>Components</h3><p>The components field is used to embed multiple content items (defined by other schemas) into the current item. The order is defined when creating or updating the content item and can be changed in the UI.</p><h4>API Representation</h4><pre><code>\"components1\": {\n    \"iv\": [{\n            \"schemaId\": \"3e6b3c9f-6de7-44a2-bdd0-4cc6ec255480\",\n            \"title\": \"My Title\",\n            \"text\": \"My Text\"\n        }, {\n            \"schemaId\": \"410a07f2-a89e-4d77-9a43-46fff835ff8c\",\n            \"image\": \"http://url/to/image\",\n            \"alt\": \"My Image\"\n        }\n    ]\n},\n// OR\n\"components2\": {\n    \"iv\": []\n},\n// OR\n\"components3\": {\n    \"iv\": null\n}</code></pre><h3 id='geolocation'>Geolocation</h3><p>The geolocation field represents a sequence of latitude and longitude and is designed to be used in combination with maps. It does not store additional data about the location, such as names, addresses or other information. You have to add additional fields for this purpose.</p><h4>API Representation</h4><pre><code>\"location\": {\n    \"iv\": {\n        \"longitude\": 32.0237703,\n        \"latitude\": -92.0390231\n    }\n},\n// OR\n\"location\": {\n    \"iv\": null\n}</code></pre><h3 id='tags'>Tags</h3><p>Tags are lists of strings that are use in the combination tag editor in the Management UI. They are especially useful if you enrich your content with external systems. At the moment, the tag editor does not support advanced tag management, such as global lists of tags, renaming and merging of tags.</p><h4>API Representation</h4><pre><code>\"tags\": {\n    \"iv\": [\n        \"sustainability\",\n        \"food\",\n        \"healthy\"\n    ]\n},\n// OR\n\"tags\": {\n    \"iv\": null\n}</code></pre><h3 id='json'>Json</h3><p>A json field is for developers. Whenever you have some structured or unstructured content, that you can't cover with the built-in field types or editors, you should use the json field. You should either write a <a href='https://docs.squidex.io/02-documentation/developer-guides/editors'>custom editor</a> when the content editors can edit the field or disable the field when the content for this field comes from an external source. Editing the json manually is delicate and can easily dismantle your processes.</p><h4>API Representation</h4><pre><code>\"metadata\": {\n    \"iv\": {\n        \"createBy\": \"auto-importer\"\n    }\n},\n// OR\n\"location\": {\n    \"iv\": null\n}</code></pre><h3 id='user-info'>User Info</h3><p>A User Info field holds an <strong>API key</strong> and a <strong>role</strong>. It lets a content item act as an API identity: a client can call the API <em>as that content item</em>, with exactly the permissions of the assigned role. This is useful when each content item represents an external system, device or customer that needs scoped access to the API.</p><p>The field editor has two inputs: the API key (with a <strong>Generate</strong> button to create a random one) and a dropdown to pick one of the App's <a href='https://docs.squidex.io/02-documentation/concepts/permissions'>roles</a>. Choose a restrictive role so the identity only has the permissions it needs.</p><p>To authenticate with the generated key, send one of the following headers. The first part of the value is always the App name:</p><pre><code>Authorization: ApiKey &lt;app-name&gt;:&lt;api-key&gt;\n\nApiKey: &lt;app-name&gt;:&lt;api-key&gt;</code></pre>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>Set a <strong>Default Role</strong> in the field's validation settings to have Squidex generate a User Info with a random API key automatically whenever a content item is created.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h4>API Representation</h4><pre><code>\"apiUser\": {\n    \"iv\": {\n        \"apiKey\": \"a5f0...c91\",\n        \"role\": \"Reader\"\n    }\n},\n// OR\n\"apiUser\": {\n    \"iv\": null\n}</code></pre><h3 id='ui'>UI</h3><p>Separator for editing UI.</p><h2 id='search-fields'>Search Fields</h2><p>By default, searching content in the Management UI uses the <strong>full-text index</strong> across all data of the schema. This is fast and powerful, but it only matches whole words or word stems, so a partial term may return no results.</p><p>To catch those partial matches you can define up to <strong>four</strong> additional <em>search fields</em>. These use a simple <strong>contains</strong> match: a content item is returned whenever the entered text appears anywhere inside one of those fields. This makes them ideal for fields such as SKUs, slugs or codes where editors often search for a fragment.</p><p>Configure them when editing the schema, in the <strong>Search Fields</strong> setting. If you need more than four extra fields, combine several fields into one with a schema <a href='/scripting'>script</a>.</p><h2 id='indexes'>Indexes</h2><p>Squidex maintains the indexes it needs for its own queries, but for large schemas you may want to add <strong>custom indexes</strong> to speed up the specific filters and sort orders your application uses most.</p><p>Open the schema and select the <strong>Indexes</strong> tab. Click <strong>Add Index</strong>, then add one or more fields and choose a sort order (<strong>Ascending</strong> or <strong>Descending</strong>) for each. The order of the fields matters and should match the order used in your queries.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>Creating or removing an index runs as a background job and can take a while, depending on the number of existing content items. The Indexes page updates automatically while the job runs.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>Indexes can also be managed through the API:</p><ul><li><code>GET /api/apps/{app}/schemas/{schema}/indexes</code> — list the indexes.</li><li><code>POST /api/apps/{app}/schemas/{schema}/indexes</code> — create an index from a list of <code>fields</code>, each with a <code>name</code> and an <code>order</code>.</li><li><code>DELETE /api/apps/{app}/schemas/{schema}/indexes/{name}</code> — remove an index.</li></ul><h2 id='deleting-a-schema'>Deleting a Schema</h2><p>Deleting a schema from the Management UI performs a <em>soft delete</em>: the schema and its content are removed from the App but can still be recovered from the backup/restore tooling.</p><p>Through the API you can also delete a schema <strong>permanently</strong>, which irreversibly removes the schema together with all of its content:</p><p><code>DELETE /api/apps/{app}/schemas/{schema}?permanent=true</code></p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "warning",
+              "title": "warning",
+              "text": "<p>Permanent deletion cannot be undone. Use it only when you are certain the content is no longer needed.</p>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-16T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "github-actions[bot]"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/02-documentation/concepts/schemas/README.md"
+        },
+        "previousTitle": {
+          "iv": "Teams"
+        },
+        "previousUrl": {
+          "iv": "https://docs.squidex.io/02-documentation/concepts/teams"
+        },
+        "nextTitle": {
+          "iv": "Modelling Relationships"
+        },
+        "nextUrl": {
+          "iv": "https://docs.squidex.io/02-documentation/concepts/schemas/modelling-relationships"
+        }
+      }
+    },
+    {
+      "id": "a8c525ec-633c-08f6-b037-7b465b9885c6",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Rules"
+        },
+        "slug": {
+          "iv": "rules"
+        },
+        "description": {
+          "iv": "Rules are Used to Automate Workflows by Reacting to Events"
+        },
+        "breadcrumbs": {
+          "iv": [
+            "Documentation",
+            "Concepts",
+            "Rules"
+          ]
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "callout",
+              "kind": "tip",
+              "title": "New to the examples?",
+              "text": "<p>These examples use the <strong>FoodCrunch</strong> sample project — see <a href='/introduction-and-use-case'>Introduction and Use Case</a> for the schemas and data they refer to.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "Rules are now flows",
+              "text": "<p>Rules used to be a <strong>trigger</strong> plus a single <strong>action</strong>. Since Squidex 7.19 the action has been replaced by a <strong>flow</strong> — an ordered sequence of <strong>steps</strong>. A rule is now a <strong>trigger</strong> plus a <strong>flow</strong>. Existing rules are migrated to flows automatically on upgrade, so nothing needs to be rewritten. See <a href='#migrating-from-actions-to-flows'>Migrating from actions to flows</a> at the end of this page.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>For step-by-step examples, see the guides in this section:</p><ul><li><a href='https://docs.squidex.io/02-documentation/concepts/rules/publish-an-event-to-azure-queues-using-rules'>Publish an Event to Azure Queues using Rules</a></li><li><a href='https://docs.squidex.io/02-documentation/concepts/rules/populate-elasticsearch-index'>Populate Elasticsearch Index</a></li></ul><h2 id='concepts'>Concepts</h2><h3 id='event'>Event</h3><p>Whenever you make a change in Squidex, such as creating content or updating settings, an event is created. An event describes what happened in the past and has a unique name, for example <code>ContentChanged</code>. You can react to events by defining rules.</p><h3 id='trigger-and-flow'>Trigger and flow</h3><p>A rule has two parts:</p><ol><li>A <strong>Trigger</strong> that defines when to run the rule. This is also called <strong>If</strong> in the UI. A trigger has a type (for example <em>Content changed</em> or <em>Asset changed</em>) and an optional <strong>condition</strong> — a JavaScript expression that must return <code>true</code> for the flow to run.</li></ol>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "6bec988c-7823-ae57-7082-72334fd183ee"
+              ],
+              "alt": "Triggers in rules"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<ol start='2'><li>A <strong>Flow</strong> that defines what to do. This is otherwise called <strong>Then</strong> in the UI. A flow is an ordered sequence of <strong>steps</strong> that run one after another. Each step performs a single operation, such as calling a webhook, sending an email or pushing data to a search index.</li></ol>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "091b9644-a4da-b0c2-cad7-3e015a8c2da8"
+              ],
+              "alt": "Steps in a flow"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>To create a rule go to <strong>Rules</strong> (1) and click <strong>+ Add Rule</strong> (2) or <strong>+ New Rule</strong>.</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "303f037c-9de5-ef84-b039-eed931362734"
+              ],
+              "alt": "Creating a rule"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>The final list of rules would look something similar to the screenshot below:</p><h2 id='triggers'>Triggers</h2><p>The trigger decides <strong>which events</strong> a rule reacts to. The following trigger types are available:</p><table><thead><tr><th>Trigger</th><th>Reacts to</th></tr></thead><tbody><tr><td><strong>Content changed</strong></td><td>Content items being created, updated, published, unpublished, status-changed or deleted.</td></tr><tr><td><strong>Asset changed</strong></td><td>Assets being uploaded, replaced, annotated or deleted.</td></tr><tr><td><strong>Comment</strong></td><td>Comments, for example when a user is mentioned.</td></tr><tr><td><strong>Schema changed</strong></td><td>Schemas being created, updated or deleted.</td></tr><tr><td><strong>Usage</strong></td><td>API usage exceeding a configured limit within a number of days.</td></tr><tr><td><strong>Cron job</strong></td><td>A schedule, so the flow runs on a time basis rather than in reaction to a change.</td></tr></tbody></table>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "Cron jobs",
+              "text": "<p>A cron trigger runs the flow on a schedule (for example <em>every day at 6 AM</em>). To protect the system, a flow cannot run more often than <strong>every 4 hours</strong>.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h3 id='conditions'>Conditions</h3><p>Most triggers accept an optional <strong>condition</strong>: a JavaScript expression that must evaluate to <code>true</code> for the flow to run. This lets a single rule react to a narrow set of events instead of creating many overlapping rules.</p><p>Here are some examples:</p><p>Specific asset events:</p><pre><code>event.type == 'Created' || event.type == 'Updated'</code></pre><p>Large assets only:</p><pre><code>event.fileSize &gt; 100000000</code></pre><p>Images only:</p><pre><code>event.isImage</code></pre><p>The condition has access to the full enriched event (described under <a href='#flow-execution'>Flow execution</a> below).</p><h2 id='flows-and-steps'>Flows and steps</h2><p>A <strong>flow</strong> is an ordered list of <strong>steps</strong>. When the trigger matches, the steps run from top to bottom. To build a flow, open the rule and click <strong>Add Step</strong>, then choose the step type and configure it.</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "091b9644-a4da-b0c2-cad7-3e015a8c2da8"
+              ],
+              "alt": "Adding a step to a flow"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h3 id='step-types'>Step types</h3><p>Each step performs one operation. The step types that used to exist as single \"rule actions\" are now available as flow steps, and new ones are added over time. The exact list is shown in the UI when you add a step; common examples include:</p><ul><li><strong>Webhook</strong> — send the event to an HTTP endpoint (see <a href='#webhooks'>Webhooks</a> below).</li><li><strong>Send email</strong> — send an email over SMTP.</li><li><strong>Search indexing</strong> — push content to Algolia, Elasticsearch, OpenSearch or Typesense.</li><li><strong>Messaging / chat</strong> — post to Slack, Discord or Microsoft Teams.</li><li><strong>Queues</strong> — enqueue a message to an Azure Storage Queue or an Azure Service Bus queue/topic.</li><li><strong>Content</strong> — create, update (upsert/patch) or delete content items.</li><li><strong>Notification</strong> — send an in-app notification to a user.</li><li><strong>Script</strong> — run a custom script for advanced logic.</li></ul>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>The text settings of most steps support placeholders and expressions so that you can build the payload from the event data. See <a href='https://docs.squidex.io/02-documentation/developer-guides/rule-formatting'>Rule formatting</a>.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h3 id='branching-with-the-if-step'>Branching with the If step</h3><p>A flow can branch with an <strong>If</strong> step. This lets you react differently depending on the content of the event — for example, send a Slack message for published items but only an email for drafts — instead of creating several rules with overlapping conditions.</p><h3 id='error-handling-and-retries'>Error handling and retries</h3><p>Steps run in sequence. If a step fails, Squidex retries it several times with increasing delays before giving up (see <a href='#4-execution'>Execution</a>). Each step has an <strong>Ignore error</strong> option:</p><blockquote><p>Ignore when this step fails and continue with the next step (after all retries), otherwise completes the flow.</p></blockquote><p>In other words, if <strong>Ignore error</strong> is off (the default) and a step keeps failing, the flow stops. If it is on, the flow continues with the next step even when that step could not complete.</p><h2 id='flow-execution'>Flow execution</h2><p>To run a flow for an event the following steps are performed:</p><ol><li><strong>Enrichment</strong>: The event is enriched with additional information.</li><li><strong>Matching</strong>: The matching rules are determined by comparing the trigger (and its condition) with the enriched event.</li><li><strong>Formatting</strong>: A flow job is created and stored. It contains all the information needed to run the flow for the current event.</li><li><strong>Execution</strong>: The job is read from the store and the steps are executed. Steps that do not succeed are retried later.</li></ol><h3 id='1-enrichment'>1. Enrichment</h3><p>Events contain only the bare minimum of information. For the <code>ContentPublished</code> event only the id of the content that has been published is needed. All other information can be derived. In addition to that, only metadata is stored, such as the time stamp and the ID of the user who created the content. This is common for all events. However, for the next steps additional information is needed. Therefore, these are retrieved from the system and enriched events are created.</p><p>The enriched events have the following structure:</p><h4 id='content-events'>Content Events</h4><pre><code>{\n    \"id\": \"123...\", // Id of the content.\n    \"actor\": { \"type\": \"subject\", \"id\": \"123...\" }, // Id of the user\n    \"appId\": { \"name\": \"my-app\", \"id\": \"123...\" }, // App name and id\n    \"created\": \"2018-01-01T12:00:00Z\",\n    \"createdBy\":  { \"type\": \"subject\", \"id\": \"123...\" },\n    \"data\": { // Content data\n        \"city\": {\n            \"en\": \"Munich\",\n            \"de\": \"München\"\n        },\n        \"population\": {\n            \"iv\": 123000\n        }\n    },\n    \"lastModified\": \"2018-01-01T12:00:00Z\",\n    \"lastModifiedBy\": { \"type\": \"subject\", \"id\": \"123...\" },\n    \"schemaId\": { \"name\": \"my-schema\", \"id\": \"123...\" }, // Schema id\n    \"status\": \"Draft\", // Status of the content, defined by the workflow\n    \"timestamp\": \"2018-01-01T12:00:00Z\",\n    \"type\": \"Created\", // The type of the event.\n    \"user\": { // The user information.\n        \"id\": \"123...\",\n        \"name\": \"John Doe\",\n        \"email\": \"john@email.com\"\n    },\n    \"version\": 1 // Version of the content, increased with any operation\n}</code></pre><p>The content event type can be one of the following values:</p><ul><li><code>Created</code>: The content has been created.</li><li><code>Updated</code>: The content has been updated.</li><li><code>Published</code>: The status of the content has been changed to <code>Published</code>.</li><li><code>Unpublished</code>: The status of the content has been changed from <code>Published</code> to another status.</li><li><code>StatusChanged</code>: The status has been changed, e.g. <code>Draft</code> to <code>Archived</code>.</li><li><code>Deleted</code>: The content has been deleted.</li></ul><h4 id='asset-events'>Asset Events</h4><pre><code>{\n    \"id\": \"123...\", // Id of the asset\n    \"actor\": { \"type\": \"subject\", \"id\": \"123...\" }, // Id of the user\n    \"appId\": { \"name\": \"my-app\", \"id\": \"123...\" }, // App name and id\n    \"created\": \"2018-01-01T12:00:00Z\",\n    \"createdBy\": \"subject:123\",\n    \"fileName\": \"Avatar.png\",\n    \"fileSize:\": 512000,\n    \"fileVersion\": 1,\n    \"isImage\": true,\n    \"lastModified\": \"2018-01-01T12:00:00Z\",\n    \"lastModifiedBy\": { \"type\": \"subject\", \"id\": \"123...\" },\n    \"mimeType\": \"image/png\",\n    \"pixelHeight\": 600,\n    \"pixelWidth\": 800,\n    \"timestamp\": \"2018-01-01T12:00:00Z\",\n    \"type\": \"Created\", // The type of the event.\n    \"user\": { // User information\n        \"id\": \"123...\",\n        \"name\": \"John Doe\",\n        \"email\": \"john@email.com\"\n    },\n    \"version\": 1 // Version of the asset, increased with any operation\n}</code></pre><p>The asset event type can be one of the following values:</p><ul><li><code>Created</code>: The asset has been uploaded.</li><li><code>Updated</code>: The file of the asset has been replaced with a newer version.</li><li><code>Annotated</code>: The metadata or slug has been changed.</li><li><code>Deleted</code>: The asset has been deleted.</li></ul><p>It is important to understand the structure because it is used in the matching step. Furthermore, some steps just pass the enriched event over to other systems. For example, the webhook step adds the event to the request body in (almost) the same format.</p><h3 id='2-matching'>2. Matching</h3><p>Let's have a look at a trigger definition first:</p>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "0ee66951-947f-ee1d-bc51-caa47711746f"
+              ],
+              "alt": "Triggers when a blog post is published or restored"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>In the matching process, it is checked whether the flow should run. There are several conditions:</p><ol><li>The event type must match the trigger:<ul><li>A rule with an <code>Asset changed</code> trigger can only handle asset events.</li><li>A rule with a <code>Content changed</code> trigger can only handle content events.</li></ul></li><li>If a condition is defined it must evaluate to <code>true</code>.</li></ol><p>A condition is a JavaScript expression that must return <code>true</code> to run the flow. See the examples under <a href='#conditions'>Conditions</a> above.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "Loop protection",
+              "text": "<p>Events that were created by another rule are skipped, to prevent endless loops.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h3 id='3-formatting'>3. Formatting</h3><p>When configuring a step, several settings must be defined. For example, a step that posts a social-media update has to define the text to publish.</p><p>Almost all text settings for steps support placeholders that allow information from the enriched event to be integrated. Furthermore, JavaScript expressions are used for complex use cases.</p><p>More information can be found at:</p><p><a href='https://docs.squidex.io/02-documentation/developer-guides/rule-formatting'>rule-formatting</a></p><h3 id='4-execution'>4. Execution</h3><p>Each step is executed on its own and Squidex will make several attempts to run a failing step:</p><ol><li>The first attempt occurs a few seconds after the event has happened.</li><li>The next attempt occurs after 5 minutes.</li><li>The next attempt occurs after 1 hour.</li><li>Another attempt occurs after 6 hours.</li><li>The next attempt occurs following 12 hours.</li></ol><p>Jobs expire after 2 days and are deleted automatically. When a step has exhausted its retries, the <a href='#error-handling-and-retries'>Ignore error</a> option decides whether the flow continues with the next step or stops.</p><h2 id='simulator'>Simulator</h2><p>Before you enable a rule you can test it with the <strong>Simulator</strong>, which replays the last events against the rule without actually running the steps. For each event the simulator shows how far the rule got in the pipeline:</p><ol><li>The event is queried from the database.</li><li>The event is enriched with additional data.</li><li>The trigger type is checked.</li><li>The condition is evaluated.</li></ol><p>Events that would run the flow are shown as <em>Success</em>; events that are filtered out are shown as <em>Skipped</em>, together with the reason. This is useful to confirm that your trigger and condition select exactly the events you expect.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>You may not see any successful event if there are no relevant operations that meet the conditions of the rule.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='migrating-from-actions-to-flows'>Migrating from actions to flows</h2><p>The flow system is backwards compatible. When you upgrade to Squidex 7.19 or later, <strong>existing rules are migrated to flows automatically</strong> — the single action of each rule becomes a flow with one step, so you do not have to rewrite anything.</p><p>There are a few things to be aware of:</p><ul><li><strong>Rule logs are not migrated.</strong> Because the database representation changed, existing rule log entries (the history of past executions) could not be carried over.</li><li><strong>Clear failed items first.</strong> If you have failing items in your rule log, it is recommended to let them succeed (or to disable the rule enqueue in the administration section until the queue has been processed) before you upgrade. If the rule log is clean, there is nothing to do.</li><li><strong>Obsolete types are removed.</strong> If a rule used a trigger or action type that no longer exists, the simulator reports a <em>STOP</em> with the reason that the type is obsolete and has been removed.</li></ul><h2 id='webhooks'>Webhooks</h2><p>The <strong>Webhook</strong> step is the most flexible step. You provide an HTTP endpoint to Squidex and each event is sent to this endpoint as a <code>POST</code> request.</p><h4 id='request-headers'>Request Headers</h4><ul><li><code>X-Application</code> and <code>User-Agent</code></li></ul><p>Used to identify the sender and has the static value: <code>Squidex Webhook</code></p><ul><li><code>X-Signature</code></li></ul><p>The signature can be used to verify that a request is from Squidex and not from a potential attacker. The signature is calculated in the following way:</p><pre><code>ToBase64String(Sha256(RequestBody + Secret))</code></pre><p>Do <strong>not expose</strong> the secret to the public, always keep it private.</p><h3 id='verifying-the-signature'>Verifying the Signature</h3><p>To confirm a request really came from Squidex, recompute the signature on your side from the <strong>raw</strong> request body (before any JSON parsing — parsing and re-serializing can change bytes and break the check) and the shared secret, then compare it against the <code>X-Signature</code> header.</p><p>Node.js (Express):</p><pre><code>import crypto from \"crypto\";\nimport express from \"express\";\n\nconst SECRET = process.env.SQUIDEX_WEBHOOK_SECRET;\nconst app = express();\n\n// Capture the raw body so the signature is computed over the exact bytes received.\napp.use(express.raw({ type: \"application/json\" }));\n\napp.post(\"/squidex-webhook\", (req, res) => {\n    const body = req.body.toString(\"utf8\");\n    const expected = crypto\n        .createHash(\"sha256\")\n        .update(body + SECRET)\n        .digest(\"base64\");\n    const received = req.headers[\"x-signature\"];\n\n    // Constant-time comparison to avoid timing attacks.\n    const ok =\n        received &amp;&amp;\n        crypto.timingSafeEqual(Buffer.from(received), Buffer.from(expected));\n\n    if (!ok) {\n        return res.sendStatus(401);\n    }\n\n    const event = JSON.parse(body);\n    // ... handle the event ...\n    res.sendStatus(200);\n});</code></pre><p>ASP.NET Core (C#):</p><pre><code>using System.Security.Cryptography;\nusing System.Text;\n\nstatic bool IsValid(string rawBody, string? signature, string secret)\n{\n    var hash = SHA256.HashData(Encoding.UTF8.GetBytes(rawBody + secret));\n    var expected = Convert.ToBase64String(hash);\n\n    return signature is not null &amp;&amp;\n        CryptographicOperations.FixedTimeEquals(\n            Encoding.UTF8.GetBytes(expected),\n            Encoding.UTF8.GetBytes(signature));\n}</code></pre><h3 id='consumer-best-practices'>Consumer Best Practices</h3><p>The endpoint you expose is called by Squidex for every matching event, so build it to be robust:</p><ul><li><strong>Respond quickly with a <code>2xx</code>.</strong> Acknowledge the request as soon as you have stored or queued it, and do the real work asynchronously. A slow endpoint is treated as a failure and <a href='#4-execution'>retried</a>.</li><li><strong>Be idempotent.</strong> Because failed steps are retried, the same event can arrive more than once. Use the content <code>id</code> together with the <code>version</code> from the payload to detect and skip duplicates.</li><li><strong>Expect retries, not ordering.</strong> Retries happen after increasing delays and events may arrive out of order; do not assume a strict sequence. Compare the <code>version</code> to ignore stale events.</li><li><strong>Return the right status.</strong> A <code>2xx</code> marks the delivery as handled; any other response is counted as a failure and the step is retried until it exhausts its attempts.</li></ul>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-16T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "github-actions[bot]"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/02-documentation/concepts/rules.md"
+        },
+        "previousTitle": {
+          "iv": "Custom Partitions (WIP)"
+        },
+        "previousUrl": {
+          "iv": "https://docs.squidex.io/02-documentation/concepts/custom-partitions"
+        },
+        "nextTitle": {
+          "iv": "Publish an Event to Azure Queues using Rules"
+        },
+        "nextUrl": {
+          "iv": "https://docs.squidex.io/02-documentation/concepts/rules/publish-an-event-to-azure-queues-using-rules"
+        }
+      }
+    },
+    {
+      "id": "f1746aac-e8a8-af6f-f87e-8d30810baab5",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Scripting"
+        },
+        "slug": {
+          "iv": "scripting"
+        },
+        "description": {
+          "iv": "Learn How to Use Scripting to Implement More Validation and Security Solutions"
+        },
+        "breadcrumbs": {
+          "iv": [
+            "Documentation",
+            "Developer Guides",
+            "Scripting"
+          ]
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='introduction'>Introduction</h2>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "tip",
+              "title": "New to the examples?",
+              "text": "<p>These examples use the <strong>FoodCrunch</strong> sample project — see <a href='/introduction-and-use-case'>Introduction and Use Case</a> for the schemas and data they refer to.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h2 id='why-scripting'>Why Scripting?</h2><p>Some business rules around security and validation are hard to solve with a generic feature that works for everybody and is easy to use. The workflow system has limitations as well and you cannot write permissions that depend on the data of the content.</p><p>In general, scripting can be used to handle gaps in the Squidex feature set.</p><h3 id='scripting-for-content'>Scripting for Content</h3><p>You can create scripts that run whenever a content item is created, updated, deleted, queried or when the status changes (e.g. from Draft to Published).</p><p>Scripts can be defined in the schema editor:</p><ol><li>Go to your <strong>App</strong> (1).</li><li>Go to the <strong>Schema</strong> (2) settings.</li><li>Select the schema (3) you want to write a script for, i.e <code>startups</code> in this example.</li><li>Select the <strong>Scripts</strong> (4) tab</li><li>Select the tab (5), depending on when you want the script to run, to work with the editor.</li></ol>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "127443e3-2e43-1a86-68fc-c242a7130f33"
+              ],
+              "alt": "Creating a script"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>In the editor, you can define scripts for the following actions:</p><ul><li><strong>Query</strong> script is executed whenever a content item is queried with the API, but not when queried by the Management UI.</li><li><strong>Prepare Query</strong> is called once for all content items of the current query. It can be used to precompute or prefetch data.</li><li><strong>Create</strong> script is executed before a content item is created.</li><li><strong>Change</strong> script is executed before the status of a content item is changed. When you use scheduling to change the status of a content item in the future, the script is called just before the status is changed and not when you schedule it. This can also stop your scheduling, when the script fails or it rejects the change.</li><li><strong>Delete</strong> script is executed before a content item is deleted.</li><li><strong>Update</strong> script is executed before a content item is updated.</li></ul><p>Content creation and updates happen in the following order:</p><ol><li>The content item is loaded. If it does not exist, the API responds with 404 (NotFound).</li><li>The data from the request is validated. The API responds with 400 (BadRequest) for invalid data.</li><li><strong>The script is executed.</strong></li><li>The data from the request is enriched with configured default values.</li><li>The constraints, such as unique fields are checked.</li></ol><p>This means that you have the guarantee in your scripts, that the data is always valid and that you cannot violate constraints such as unique fields when you auto-generate or change content data.</p>"
+            },
+            {
+              "schemaId": "callout",
+              "kind": "info",
+              "title": "info",
+              "text": "<p>Scripts are executed for the REST endpoint as well as for the GraphQL endpoint.</p>"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<h3 id='scripting-for-assets'>Scripting for Assets</h3><p>Asset scripts can be defined in the settings:</p><ol><li>Go to your App (1).</li><li>Go to the <strong>Settings</strong> (2).</li><li>Select the <strong>Asset Scripts</strong> (3) menu item.</li><li>Select the script type (4) you want to edit.</li></ol>"
+            },
+            {
+              "schemaId": "figure",
+              "image": [
+                "0ab07de9-aa09-e7b4-6cf8-eeea8a376585"
+              ],
+              "alt": "Scripting for Assets"
+            },
+            {
+              "schemaId": "rich-text",
+              "text": "<p>In the editor you can define scripts for the following actions:</p><ul><li><strong>Annotate</strong> script is executed before the metadata of an asset is changed.</li><li><strong>Create</strong> script is executed before an asset is created.</li><li><strong>Moved</strong> script is executed before an asset is moved to another folder.</li><li><strong>Delete</strong> script is executed before an asset is deleted.</li><li><strong>Update</strong> script is executed before an asset is replaced with a new file.</li></ul><h2 id='in-this-section'>In This Section</h2><ul><li><a href='https://docs.squidex.io/02-documentation/developer-guides/scripting/execution-and-variables'>Execution and Variables</a> — the scripting sandbox, the <code>ctx</code> variables and the built-in methods.</li><li><a href='https://docs.squidex.io/02-documentation/developer-guides/scripting/use-cases'>Scripting Use Cases</a> — practical examples for validation, security and computed fields.</li><li><a href='https://docs.squidex.io/02-documentation/developer-guides/scripting/scripting-helper-methods'>Scripting Helper Methods</a> — the shared helper functions available to scripts and rules.</li></ul>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-07T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "Sebastian Stehle"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/02-documentation/developer-guides/scripting/README.md"
+        },
+        "previousTitle": {
+          "iv": "Preview Content"
+        },
+        "previousUrl": {
+          "iv": "https://docs.squidex.io/02-documentation/developer-guides/preview"
+        },
+        "nextTitle": {
+          "iv": "Execution and Variables"
+        },
+        "nextUrl": {
+          "iv": "https://docs.squidex.io/02-documentation/developer-guides/scripting/execution-and-variables"
+        }
+      }
+    },
+    {
+      "id": "b35e4491-fb2f-93d5-831f-64fd7e0034b2",
+      "schema": "pages",
+      "status": "Published",
+      "data": {
+        "title": {
+          "iv": "Installation Instructions"
+        },
+        "slug": {
+          "iv": "installation"
+        },
+        "description": {
+          "iv": "Instructions for installing Squidex on your own infrastructure."
+        },
+        "breadcrumbs": {
+          "iv": [
+            "Getting Started",
+            "Installation Instructions"
+          ]
+        },
+        "sections": {
+          "iv": [
+            {
+              "schemaId": "rich-text",
+              "text": "<p>Squidex runs anywhere you can run its Docker image together with a MongoDB database. Pick the platform closest to your environment below.</p><p>Each platform guide follows the same shape so you know what to expect:</p><ol><li><strong>Prerequisites</strong> — what you need before you start.</li><li><strong>Deploy</strong> — the steps to get Squidex and its database running.</li><li><strong>Required configuration</strong> — the settings that matter, above all <code>URLS__BASEURL</code>.</li><li><strong>First login</strong> — signing in as the administrator and creating your first App.</li><li><strong>Troubleshooting</strong> — where to look when something goes wrong.</li></ol><p>Two things apply to <strong>every</strong> installation regardless of platform:</p><ul><li><a href='https://docs.squidex.io/01-getting-started/installation/configuration'>Configuration Options</a>, including <a href='https://docs.squidex.io/01-getting-started/installation/configuration#securing-a-production-installation'>securing a production installation</a>.</li><li><a href='https://docs.squidex.io/01-getting-started/installation/troubleshooting-and-support'>Troubleshooting and Support</a>.</li></ul><h2 id='choose-your-target-platform'>Choose your Target Platform</h2><p>If you want to install Squidex on a bare metal server or virtual machine.</p><ul><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-iis'>Install with IIS under Windows</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-docker'>Install with Docker (Linux, OS X, Windows)</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-kubernetes'>Install on Kubernetes</a></li></ul><h2 id='choose-your-cloud-provider'>Choose your Cloud provider</h2><p>If you want to install Squidex in the Cloud.</p><ul><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-azure'>Install on Azure App Service</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-azure-arm'>Install as Azure Containers (ARM)</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-aws-ec2'>Install on AWS EC2 using Docker</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-gcp'>Install on Google Cloud Platform (GCP)</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-heroku'>Install on Heroku</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-render'>Install on Render</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-vultr'>Install on VULTR</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-weeny-cloud'>Install on Weeny Cloud</a></li></ul><h2 id='how-to-configure-squidex'>How to Configure Squidex</h2><p>For all installations.</p><ul><li><a href='https://docs.squidex.io/01-getting-started/installation/configuration'>Configuration Options</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/configuration#securing-a-production-installation'>Securing a Production Installation</a></li><li><a href='https://docs.squidex.io/01-getting-started/installation/upgrading'>Upgrading Squidex</a></li></ul><h2 id='external-identity-provider'>Optional: Sign in with an External Identity Provider</h2><p>To let users sign in to Squidex with an existing account, for example from Microsoft Entra ID (Azure AD).</p><ul><li><a href='https://docs.squidex.io/01-getting-started/installation/external-identity-providers'>External Identity Providers</a></li></ul><h2 id='deprecated'>Deprecated</h2><p>These guides are kept for existing installations only. Do not use them for new setups.</p><ul><li><a href='https://docs.squidex.io/01-getting-started/installation/install-identity'>Install Identity</a> — Squidex Identity, a single sign-on server for your end users, is no longer maintained.</li><li><a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-aws'>Install on AWS</a> — the AWS Marketplace image it describes is no longer available. Use <a href='https://docs.squidex.io/01-getting-started/installation/platforms/install-on-aws-ec2'>AWS EC2 using Docker</a> instead.</li></ul>"
+            }
+          ]
+        },
+        "updated": {
+          "iv": "2026-12-21T00:00:00Z"
+        },
+        "updatedBy": {
+          "iv": "github-actions[bot]"
+        },
+        "editUrl": {
+          "iv": "https://github.com/Squidex/squidex-docs2/tree/master/docs/01-getting-started/installation/README.md"
+        },
+        "previousTitle": {
+          "iv": "Run a Starter"
+        },
+        "previousUrl": {
+          "iv": "https://docs.squidex.io/01-getting-started/quick-start-guides/run-a-starter"
+        },
+        "nextTitle": {
+          "iv": "Platforms"
+        },
+        "nextUrl": {
+          "iv": "https://docs.squidex.io/01-getting-started/installation/platforms"
+        }
+      }
+    }
+  ]
+}
